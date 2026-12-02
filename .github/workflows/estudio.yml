@@ -1,0 +1,35 @@
+name: Paquetes de estudio
+# Genera los paquetes de estudio (por ahora, referencias cruzadas de
+# OpenBible.info, CC BY) y los publica en el release "estudio".
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/estudio.yml
+      - tools/estudio/**
+permissions:
+  contents: write
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probar
+        run: pip install -q pytest && cd tools/estudio && python -m pytest -q
+      - name: Referencias cruzadas
+        run: |
+          curl -sSfL -o refs.zip https://a.openbible.info/data/cross-references.zip
+          unzip -o -q refs.zip
+          mkdir -p paquetes
+          python tools/estudio/referencias.py cross_references.txt paquetes/referencias.sqlite
+      - name: Publicar en el release "estudio"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view estudio >/dev/null 2>&1 || gh release create estudio --title "Paquetes de estudio" --notes "Referencias cruzadas de OpenBible.info (CC BY 4.0), convertidas a SQLite para la app." --target "$GITHUB_SHA"
+          gh release upload estudio paquetes/*.sqlite --clobber
