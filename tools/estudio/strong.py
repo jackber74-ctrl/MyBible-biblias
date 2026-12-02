@@ -145,8 +145,10 @@ def main(argv: list[str] | None = None) -> int:
     with tempfile.TemporaryDirectory() as tmp:
         zipfile.ZipFile(kjv_zip).extractall(tmp)
         conf = comentarios.parse_conf(next(Path(tmp, "mods.d").glob("*.conf")).read_text("utf-8", "replace"))
-        if not comentarios.is_public_domain(conf):
-            print("La KJV del módulo no está marcada como dominio público")
+        lic = conf.get("distributionlicense", "")
+        print(f"Licencia del módulo {conf['_id']}: {lic}")
+        if not (comentarios.is_public_domain(conf) or "for any purpose" in lic.lower()):
+            print("La licencia del módulo no permite redistribuirlo")
             return 1
         n = write_package(out, kjv_verses(Path(tmp), conf), lexicon)
     print(f"{n} versículos, {len(lexicon)} entradas de diccionario -> {out} ({out.stat().st_size / 1048576:.1f} MB)")
