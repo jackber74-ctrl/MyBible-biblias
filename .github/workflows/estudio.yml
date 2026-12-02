@@ -39,6 +39,12 @@ jobs:
               || echo "ERROR con $m"
           done
           python tools/estudio/comentarios.py --catalogo paquetes
+      - name: Guardar los módulos originales en el release "fuentes-sword"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view fuentes-sword >/dev/null 2>&1 || gh release create fuentes-sword --title "Módulos SWORD de origen" --notes "Copia de los módulos de dominio público de CrossWire usados para generar los comentarios." --target "$GITHUB_SHA"
+          gh release upload fuentes-sword ./*.zip --clobber
       - name: Publicar en el release "estudio"
         env:
           GH_TOKEN: ${{ github.token }}

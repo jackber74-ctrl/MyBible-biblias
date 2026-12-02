@@ -120,7 +120,7 @@ def open_module(module_dir: Path, conf: dict):
 
 def convert(module_dir: Path, conf: dict, out: Path) -> dict:
     bible = open_module(module_dir, conf)
-    rows = []
+    rows, errors = [], []
     for testament_books in bible.get_structure().get_books().values():
         for book in testament_books:
             code = OSIS_TO_USFM.get(book.osis_name)
@@ -131,10 +131,13 @@ def convert(module_dir: Path, conf: dict, out: Path) -> dict:
                 for v in range(1, n + 1):
                     try:
                         raw = bible.get(books=[book.name], chapters=[c], verses=[v], clean=False)
-                    except Exception:
+                    except Exception as e:  # se cuenta y se informa al final
+                        errors.append(f"{book.osis_name} {c}:{v}: {e}")
                         raw = ""
                     verses.append((v, to_text(raw) if raw else ""))
                 rows += [(code, c, a, b, t) for a, b, t in group_entries(verses)]
+    if errors:
+        print(f"{len(errors)} versículos con error en {conf['_id']}, por ejemplo: {errors[:3]}")
     if out.exists():
         out.unlink()
     db = sqlite3.connect(out)
