@@ -1,6 +1,6 @@
 name: Paquetes de estudio
 # Genera los paquetes de estudio (referencias cruzadas de OpenBible.info, CC BY,
-# y comentarios de dominio público de CrossWire) y los publica en el release "estudio".
+# comentarios de dominio público de CrossWire y palabras originales con Strong) y los publica en el release "estudio".
 on:
   workflow_dispatch:
   push:
@@ -39,6 +39,12 @@ jobs:
               || echo "ERROR con $m"
           done
           python tools/estudio/comentarios.py --catalogo paquetes
+      - name: Palabras originales (KJV con números Strong y diccionarios de Strong)
+        run: |
+          curl -sSfL -o KJV.zip https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/KJV.zip
+          curl -sSfL -o heb.js https://raw.githubusercontent.com/openscriptures/strongs/master/hebrew/strongs-hebrew-dictionary.js
+          curl -sSfL -o grk.js https://raw.githubusercontent.com/openscriptures/strongs/master/greek/strongs-greek-dictionary.js
+          python tools/estudio/strong.py KJV.zip heb.js grk.js paquetes/original.sqlite
       - name: Guardar los módulos originales en el release "fuentes-sword"
         env:
           GH_TOKEN: ${{ github.token }}
