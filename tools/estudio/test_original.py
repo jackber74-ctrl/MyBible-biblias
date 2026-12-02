@@ -6,6 +6,7 @@ HEB = [
     "Gen.1.1#01=L\tבְּ/רֵאשִׁ֖ית\tbe./re.Shit\tin/ beginning\tH9003/{H7225G}\tHR/Ncfsa\t\t\tH7225G\n",
     "Gen.1.1#02=L\tבָּרָ֣א\tba.Ra'\the created\t{H1254A}\tHVqp3ms\t\t\tH1254A\n",
     "Gen.1.1#02=K\tבָּרָא\tba.Ra'\the created\t{H1254A}\tHVqp3ms\t\t\tH1254A\n",
+    "1Sa.1.1#01=L\tוַֽ/יְהִי֩\tva/y.hi\tand/ he was\tH9001/{H1961}\tHc/Vqw3ms\n",
     "Gen.31.55(32.1)#01=L\tוַ/יַּשְׁכֵּ֨ם\tva/i.yash.Kem\tand/ he rose early\tH9001/{H7925}\tHc/Vhw3ms\n",
     "# Gen.1.1\tcomentario\tno\tes\tuna\tpalabra\n",
 ]
@@ -29,6 +30,7 @@ def test_hebrew_follows_leningrad_and_english_versification():
     assert [r[0] for r in verses[("GEN", 1, 1)]] == ["בְּרֵאשִׁ֖ית", "בָּרָ֣א"]
     assert verses[("GEN", 1, 1)][0][1:5] == ("be.re.Shit", "in beginning", "", "H7225G")
     assert ("GEN", 31, 55) in verses
+    assert ("1SA", 1, 1) in verses
 
 
 def test_greek_prefers_critical_text_with_tr_fallback():
@@ -43,7 +45,7 @@ def test_lexicon_uses_dstrong_and_cleans_html(tmp_path):
     assert set(lex) == {"H7225G", "H7225H"}
     assert lex["H7225G"][3] == ": beginning\n1) first\n2) chief"
     out = tmp_path / "o.sqlite"
-    assert o.build(out, lex, o.read_tagged(HEB, o.parse_hebrew_line, greek=False)) == 2
+    assert o.build(out, lex, o.read_tagged(HEB, o.parse_hebrew_line, greek=False)) == 3
     db = sqlite3.connect(out)
     assert db.execute("SELECT gloss FROM lexicon WHERE id='H7225G'").fetchone() == ("first: beginning",)
     assert dict(db.execute("SELECT key, value FROM meta"))["kind"] == "original"

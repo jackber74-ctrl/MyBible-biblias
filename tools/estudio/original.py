@@ -31,7 +31,7 @@ STEP_TO_USFM = {
     "3Jn": "3JN", "Jud": "JUD", "Rev": "REV",
 }
 
-_REF = re.compile(r"^([1-3]?[A-Z][a-z]{2})\.(\d+)\.(\d+)[^#]*#(\d+)=([^\t]+)$")
+_REF = re.compile(r"^([1-3][A-Z][a-z]|[A-Z][a-z]{2})\.(\d+)\.(\d+)[^#]*#(\d+)=([^\t]+)$")
 
 
 def parse_ref(cell: str):
