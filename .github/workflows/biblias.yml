@@ -1,0 +1,39 @@
+name: Biblias libres desde eBible
+# Descarga las Biblias de libre redistribución de eBible.org, las convierte en
+# paquetes SQLite y las publica en el release "biblias" del repositorio.
+on:
+  workflow_dispatch:
+    inputs:
+      idiomas:
+        description: Códigos ISO 639-3 separados por coma
+        default: spa,eng,por,fra,cmn,arb,hin,rus,deu,lat,grc,hbo
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/biblias.yml
+      - tools/importer/**
+permissions:
+  contents: write
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      IDIOMAS: ${{ inputs.idiomas || 'spa,eng,por,fra,cmn,arb,hin,rus,deu,lat,grc,hbo' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probar el importador
+        run: pip install -q pytest && cd tools/importer && python -m pytest -q
+      - name: Descargar catálogo de eBible
+        run: curl -sSfL -o translations.csv https://ebible.org/Scriptures/translations.csv
+      - name: Descargar y convertir
+        run: python tools/importer/build_from_ebible.py translations.csv paquetes --idiomas "$IDIOMAS"
+      - name: Publicar en el release "biblias"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view biblias >/dev/null 2>&1 || gh release create biblias --title "Biblias libres" --notes "Paquetes generados automáticamente desde eBible.org. Solo versiones de libre redistribución." --target "$GITHUB_SHA"
+          gh release upload biblias paquetes/*.sqlite paquetes/catalogo.json --clobber
