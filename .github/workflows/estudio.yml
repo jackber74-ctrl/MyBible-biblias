@@ -1,6 +1,6 @@
 name: Paquetes de estudio
-# Genera los paquetes de estudio (por ahora, referencias cruzadas de
-# OpenBible.info, CC BY) y los publica en el release "estudio".
+# Genera los paquetes de estudio (referencias cruzadas de OpenBible.info, CC BY,
+# y comentarios de dominio público de CrossWire) y los publica en el release "estudio".
 on:
   workflow_dispatch:
   push:
@@ -13,23 +13,41 @@ permissions:
 jobs:
   construir:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Probar
-        run: pip install -q pytest && cd tools/estudio && python -m pytest -q
+        run: pip install -q pytest pysword==0.2.8 && cd tools/estudio && python -m pytest -q
       - name: Referencias cruzadas
         run: |
           curl -sSfL -o refs.zip https://a.openbible.info/data/cross-references.zip
           unzip -o -q refs.zip
           mkdir -p paquetes
           python tools/estudio/referencias.py cross_references.txt paquetes/referencias.sqlite
+      - name: Comentarios disponibles en CrossWire
+        run: |
+          curl -sSfL -o mods.d.tar.gz https://www.crosswire.org/ftpmirror/pub/sword/raw/mods.d.tar.gz
+          python tools/estudio/comentarios.py --listar mods.d.tar.gz
+      - name: Comentarios de dominio público
+        run: |
+          for m in MHCC JFB Barnes Clarke Wesley; do
+            curl -sSfL -o "$m.zip" "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/$m.zip" \
+              && python tools/estudio/comentarios.py "$m.zip" paquetes \
+              || echo "ERROR con $m"
+          done
+          python tools/estudio/comentarios.py --catalogo paquetes
+      - name: Guardar los módulos originales en el release "fuentes-sword"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view fuentes-sword >/dev/null 2>&1 || gh release create fuentes-sword --title "Módulos SWORD de origen" --notes "Copia de los módulos de dominio público de CrossWire usados para generar los comentarios." --target "$GITHUB_SHA"
+          gh release upload fuentes-sword ./*.zip --clobber
       - name: Publicar en el release "estudio"
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view estudio >/dev/null 2>&1 || gh release create estudio --title "Paquetes de estudio" --notes "Referencias cruzadas de OpenBible.info (CC BY 4.0), convertidas a SQLite para la app." --target "$GITHUB_SHA"
-          gh release upload estudio paquetes/*.sqlite --clobber
+          gh release view estudio >/dev/null 2>&1 || gh release create estudio --title "Paquetes de estudio" --notes "Referencias cruzadas de OpenBible.info (CC BY 4.0) y comentarios de dominio público de CrossWire, convertidos a SQLite para la app." --target "$GITHUB_SHA"
+          gh release upload estudio paquetes/*.sqlite paquetes/comentarios.json --clobber
