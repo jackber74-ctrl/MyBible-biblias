@@ -56,7 +56,7 @@ def select(rows: list[dict], languages: set[str], ids: set[str]) -> list[dict]:
             continue
         if ids and r["translationId"] in ids:
             out.append(r)
-        elif not ids and r["languageCode"] in languages:
+        elif not ids and ("todos" in languages or r["languageCode"] in languages):
             out.append(r)
     return out
 
@@ -109,7 +109,8 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("catalog_csv", type=Path)
     p.add_argument("out_dir", type=Path)
-    p.add_argument("--idiomas", default="", help="Códigos ISO 639-3 separados por coma")
+    p.add_argument("--idiomas", default="", help="Códigos ISO 639-3 separados por coma, o 'todos'")
+    p.add_argument("--hilos", type=int, default=1, help="Descargas en paralelo")
     p.add_argument("--ids", default="", help="translationId de eBible separados por coma")
     args = p.parse_args(argv)
 
@@ -117,17 +118,25 @@ def main(argv: list[str] | None = None) -> int:
     chosen = select(rows, {x for x in args.idiomas.split(",") if x}, {x for x in args.ids.split(",") if x})
     args.out_dir.mkdir(parents=True, exist_ok=True)
     catalog, failed = [], []
-    for row in chosen:
+
+    def work(row):
         try:
-            meta = build_one(row, args.out_dir)
+            return row, build_one(row, args.out_dir), None
         except Exception as e:  # una versión rota no detiene las demás
-            failed.append(f"{row['translationId']}: {e}")
-            continue
-        if meta:
-            catalog.append(meta)
-            print(f"OK  {meta['id']:<14} {meta['language']:<4} {meta['canon']:<30} {meta['verses']:>6} vers. · {meta['license']}")
-        else:
-            failed.append(f"{row['translationId']}: sin libros")
+            return row, None, e
+
+    from concurrent.futures import ThreadPoolExecutor
+
+    with ThreadPoolExecutor(max_workers=max(1, args.hilos)) as pool:
+        for row, meta, err in pool.map(work, chosen):
+            if err:
+                failed.append(f"{row['translationId']}: {err}")
+            elif meta:
+                catalog.append(meta)
+                print(f"OK  {meta['id']:<14} {meta['language']:<4} {meta['canon']:<30} {meta['verses']:>6} vers. · {meta['license']}")
+            else:
+                failed.append(f"{row['translationId']}: sin libros")
+    catalog.sort(key=lambda m: (m["language_name"], m["name"]))
     (args.out_dir / "catalogo.json").write_text(json.dumps(catalog, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"\n{len(catalog)} versiones listas, {len(failed)} con error")
     for f in failed:
