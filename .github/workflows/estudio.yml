@@ -1,6 +1,6 @@
 name: Paquetes de estudio
 # Genera los paquetes de estudio (referencias cruzadas de OpenBible.info, CC BY,
-# comentarios de dominio público de CrossWire y palabras originales de STEPBible) y los publica en el release "estudio".
+# comentarios de dominio público de CrossWire, palabras originales de STEPBible y el diccionario bíblico de UBS en español) y los publica en el release "estudio".
 on:
   workflow_dispatch:
   push:
@@ -56,6 +56,13 @@ jobs:
             curl -sSfL -o "step/$(basename "$f")" "$url"
           done
           python tools/estudio/original.py paquetes/original.sqlite step/*.txt
+      - name: Diccionario bíblico en español (Sociedades Bíblicas Unidas, CC BY-SA)
+        run: |
+          base="https://raw.githubusercontent.com/ubsicap/ubs-open-license/main/dictionaries"
+          mkdir -p ubs
+          curl -sSfL -o ubs/hebreo.json "$base/hebrew/JSON/UBSHebrewDic-v0.9.4-es.JSON"
+          curl -sSfL -o ubs/griego.json "$base/greek/JSON/UBSGreekNTDic-v1.1-es.JSON"
+          python tools/estudio/diccionario.py paquetes/diccionario.sqlite ubs/hebreo.json ubs/griego.json step/*.txt
       - name: Guardar los módulos originales en el release "fuentes-sword"
         env:
           GH_TOKEN: ${{ github.token }}
