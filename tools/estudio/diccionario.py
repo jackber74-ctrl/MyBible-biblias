@@ -312,7 +312,10 @@ def construir(out: Path, ubs: list, step: dict, complementos, rdr, versos: dict,
             for g in a["glosas"]:
                 if g not in glosas:
                     glosas.append(g)
-        buscar = " ".join([*e["strongs"], sin_marcas(lema), sin_marcas(xlit).replace(".", ""), sin_marcas(" ".join(glosas))])
+        xl = re.sub(r"[.'ʼ’]", "", sin_marcas(xlit))
+        # Variante a la española (jesed, jaris) para quien busca como se pronuncia.
+        xl_es = xl.replace("ch", "j").replace("kh", "j")
+        buscar = " ".join([*e["strongs"], sin_marcas(lema), xl, xl_es if xl_es != xl else "", sin_marcas(" ".join(glosas))])
         db.execute("INSERT INTO entradas VALUES (?,?,?,?,?,?,?,?,?)",
                    (i, lema, xlit, e["idioma"], e["categoria"], ", ".join(glosas[:12]),
                     ", ".join(e["relacionadas"]), e["fuente"], buscar))

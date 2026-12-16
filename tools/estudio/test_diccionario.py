@@ -62,6 +62,7 @@ def test_paquete(tmp_path):
     e = db.execute("SELECT e.xlit, e.glosas, e.buscar FROM entradas e JOIN strongs s ON s.entrada = e.id "
                    "WHERE s.strong = 'H0430'").fetchone()
     assert e[0] == "e.lo.him" and e[1] == "Dios" and "elohim" in e[2]
+    assert "jesed" in d.sin_marcas("che.sed").replace(".", "").replace("ch", "j")
     assert db.execute("SELECT refs FROM acepciones").fetchone()[0] == "GEN 1:1;GEN 31:11"
     assert db.execute("SELECT veces, refs FROM apariciones WHERE strong='H0430'").fetchone() == (1, "GEN 1:1")
     assert db.execute("SELECT glosas FROM entradas WHERE fuente='MyBible'").fetchone()[0] == "sobre, contra"
