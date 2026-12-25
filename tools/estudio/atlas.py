@@ -136,7 +136,7 @@ def read_routes(path: Path) -> list[dict]:
         else:
             m = re.match(r"^(\w{3}) (\d+):(\d+)$", p[1])
             assert m and m[1] in BOOKS, f"Pasaje mal escrito: {ln}"
-            routes[-1]["stops"].append((p[0], m[1], int(m[2]), int(m[3])))
+            routes[-1]["stops"].append((p[0], m[1], int(m[2]), int(m[3]), p[2].split(" (")[0]))
     return routes
 
 
@@ -200,14 +200,21 @@ def build(entities: dict, locations: dict, mapping: dict, topics: dict, routes: 
                 other = ids.get(primary(o) or "")
                 if other and other != n:
                     links.add((n, rel, other))
-    route_rows, stop_rows = [], []
+    route_rows, stop_rows, missing = [], [], []
+    by_name = {names(entities[eid]).get("en", ("",))[0]: eid for eid in reversed(keep) if entities[eid]["type"] == "place"}
     for k, r in enumerate(routes):
         route_rows += [(r["id"], k, r["line"], lang, t) for lang, t in r["titles"].items()]
-        for i, (oid, *ref) in enumerate(r["stops"]):
-            eid = obi.get(oid)
+        for i, (oid, *ref, english) in enumerate(r["stops"]):
+            # Algunos lugares de ACAI no traen el id de OpenBible.info: se buscan por su nombre.
+            eid = obi[oid] if obi.get(oid) in ids else by_name.get(english)
             if eid not in ids:
-                raise SystemExit(f"El viaje {r['id']} cita un lugar que no está en ACAI: {oid} {ref}")
+                near = [(k, e.get("primary_id"), len(as_list(e.get("references")))) for k, e in entities.items()
+                        if english.split()[-1].lower() in k.lower()]
+                missing.append(f"{r['id']}: {english} {oid} {ref}; parecidos: {near[:6]}")
+                continue
             stop_rows.append((r["id"], i, ids[eid], *ref))
+    if missing:
+        raise SystemExit("Viajes con lugares que no están en ACAI:\n" + "\n".join(missing))
     shapes = [
         (kind, " ".join(f"{round(x * 1000)} {round(y * 1000)}" for x, y in line))
         for kind in ("land", "lakes", "rivers") for line in base[kind]
