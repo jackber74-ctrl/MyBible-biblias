@@ -1,4 +1,4 @@
-# id de OpenBible.info	latitud	longitud	segura (1) o discutida (0)	lugar actual
+# id de OpenBible.info o de TIPNR (STEPBible)	latitud	longitud	segura (1) o discutida (0)	lugar actual
 # Fuente: OpenBible.info Bible Geocoding Data (CC BY 4.0), a través de Atlas Biblica Open Reference Data (CC BY 4.0).
 a0009b3	32.7889	35.2932	0	Horbat Rumah
 a009e7d	32.6804	35.4863	0	Hadita
@@ -1191,3 +1191,1001 @@ afe4be0	32.8042	36.0158	0
 afe6972	34.3875	47.1321	0	
 afef438	41.5619	12.8739	1	Three Taverns
 aff04b8	36.9604	30.8537	1	Perga
+Abana@2Ki.5.12	33.5135	36.305	1	Barada River
+Abdon@Jos.19.28-1Ch	33.0477	35.1619	1	Tel Avdon
+Abel-beth-maacah@2Sa.20.14-2Ch	33.2581	35.581	1	Tel Abel Beth Maacah
+Abel-keramim@Jdg.11.33	31.8756	36.0049	0	Sahab
+Abel-meholah@Jdg.7.22-1Ki	32.3743	35.5609	0	Tell Abu Sus
+Abilene@Luk.3.1	33.6267	36.1058	1	
+Abronah@Num.33.34-	29.5307	35.0	0	
+Accad@Gen.10.10	33.0256	44.3919	0	Tell Sheshubar
+Acco@Jdg.1.31-Act	32.9211	35.0883	1	Tel Akko
+Achaia@Act.18.12-1Th	38.72	22.54	1	Achaia
+Achor_Valley@Jos.7.24-Hos	31.7167	35.3833	0	Al Buqay’ah
+Achshaph@Jos.11.1-	32.7589	35.0903	0	Tel Regev
+Achzib@Gen.38.5-Mic	31.6421	34.953	0	Tel el Beida
+Achzib@Jos.19.29-Jdg	33.0483	35.1027	1	Tel Achziv
+Adadah@Jos.15.22	31.1521	34.9791	0	Khirbet Aro’er
+Adam@Jos.3.16	32.1039	35.5468	1	Tell ed Damiyeh
+Adamah@Jos.19.36	32.7997	35.4597	0	Qarn Hattin
+Adami-nekeb@Jos.19.33	32.7492	35.4592	0	Tel Adami
+Addan@Ezr.2.59-Neh	32.5433	44.4222	0	
+Addar@Jos.15.3	30.5834	34.4841	0	
+Adithaim@Jos.15.36	31.9633	34.9518	0	Al Haditha
+Admah@Gen.10.19-Hos	31.2085	35.4492	0	
+Adoraim@2Ch.11.9	31.5051	35.0275	1	Dura
+Adramyttium@Act.27.2	39.5007	26.9327	1	Oren
+Adriatic_Sea@Act.27.27	38	19	1	Adriatic and Ionian Seas
+Adullam@Gen.38.1-Mic	31.6517	35.0017	1	Khirbet esh Sheikh Madhkur
+Adummim@Jos.15.7-	31.8175	35.3615	1	Adummim
+Aenon@Jhn.3.23	32.3815	35.5282	0	Umm el Umdan
+Ahava@Ezr.8.15-	32.5433	44.4222	0	
+Ahlab@Jos.19.29-Jdg	33.3178	35.2434	0	Khirbet al Mahalib
+Ai@Gen.12.8-Isa	31.9169	35.2611	1	Et Tell
+Ai@Jer.49.3	31.1342	35.64	0	Khirbet Ai
+Aijalon@Jos.10.12-2Ch	31.8411	35.0236	1	Yalo
+Ain@Jos.15.32-Neh	31.3833	34.8656	0	
+Ain@Num.34.11-Zec	31.3833	34.8656	0	Tel Halif
+Akeldama@Mat.27.7-Act	31.7684	35.2329	0	Akeldama
+Akrabbim@Num.34.4-Jdg	30.9066	35.1313	0	Ma’ale Akrabbim
+Alemeth@Jos.21.18-1Ch	31.8249	35.2735	1	
+Alexandria@Act.6.9-	31.1825	29.8965	1	Alexandria
+Allammelech@Jos.19.26	32.7718	35.1557	0	Tel Alil
+Allon-bacuth@Gen.35.8	31.9228	35.2414	1	
+Allon@Jos.19.33	32.7211	35.4106	1	
+Alush@Num.33.13-	28.7703	33.7675	0	Wadi el Esh
+Amad@Jos.19.26	32.6725	35.0233	0	
+Amalek@Gen.14.7-Psa	30.6483	34.4222	1	
+Amam@Jos.15.26	31.2185	34.9068	0	Be’er Nevatim
+Amana@Sng.4.8	33.6889	36.0317	0	Jebel Zabadani
+Amaw@Num.22.5	36.7014	38.0865	0	between Aleppo and Carchemish
+Ammah@2Sa.2.24	31.841	35.2795	0	east of Gibeon
+Ammon@Gen.19.38-Zep	31.9547	35.9343	1	
+Amphipolis@Act.17.1	40.8202	23.8472	1	Amphipolis
+Anab@Jos.11.21-	31.4121	34.9549	0	Khirbet Anab es Seghireh
+Anaharath@Jos.19.19	32.6534	35.4661	0	Tell Rekhesh
+Ananiah@Neh.11.32	31.7717	35.2559	0	
+Anathoth@Jos.21.18-Jer	31.8075	35.2576	1	Ras el Kharruba
+Angle@2Ch.26.9	31.7767	35.2342	1	
+Anim@Jos.15.50	31.3536	35.0635	0	Horbat Anim
+Antioch@Act.13.14-2Ti	38.3061	31.1892	1	Antioch in Pisidia
+Antioch@Act.6.5-Gal	36.2267	36.1717	1	Antioch on the Orontes
+Antipatris@Act.23.31	32.105	34.9304	1	Tell Ras el Ain
+Aphek@1Ki.20.26-2Ki	32.7837	35.6373	0	Tel Ein Gev
+Aphek@Jos.12.18-1Sa	32.105	34.9304	1	Tell Ras el Ain
+Aphek@Jos.13.4-Jdg	32.8461	35.1119	1	Tel Afek
+Apollonia@Act.17.1	40.6237	23.4697	1	Apollonia
+Ar@Num.21.15-Isa	31.3599	35.7828	0	Khirbet al Balua
+Arab@Jos.15.52	31.4319	35.0296	0	Khirbet er Rabiyeh
+Arabah@Deu.1.1-Zec	30.4169	35.1514	1	Arabah
+Arabia@2Sa.23.35-Gal	23	46	1	Arabian Peninsula
+Arad@Num.21.1-Jdg	31.2808	35.125	0	Tel Arad
+Aram-maacah@1Ch.19.6	33.2581	35.581	1	
+Aram-naharaim@Psa.60.1	36.8644	39.0328	1	
+Aram-zobah@Psa.60.1	33.9353	36.1508	1	
+Ararat@Gen.8.4-Jer	39.7028	44.3004	1	Urartu
+Areopagus@Act.17.19-	37.9722	23.7236	1	Areopagus
+Argob@Deu.3.4-1Ki	32.9695	36.4554	1	Argob
+Arnon@Num.21.13-Jer	31.4658	35.5733	1	Wadi Mujib
+Aroer@1Sa.30.28	31.1521	34.9791	1	Khirbet Aro’er
+Aroer@Deu.2.36-Jer	31.4708	35.8194	1	Arair
+Aroer@Num.32.34-Isa	31.4708	35.8194	1	Arair
+Arpad@2Ki.18.34-Jer	36.4725	37.0947	1	Tell Rifat
+Arubboth@1Ki.4.10	32.4073	35.1336	0	Khirbet el Hamam
+Arumah@Jdg.9.41-2Ki	32.1476	35.3216	0	Khirbet Urmah
+Arvad@Ezk.27.8-	34.8561	35.8583	1	Arwad
+Ashan@Jos.15.42-1Ch	31.2814	34.7974	0	Khirbet Asan
+Ashdod@Jos.11.22-Act	31.7572	34.6578	1	Tel Ashdod
+Ashkelon@Jos.13.3-Zec	31.6639	34.5458	1	Tel Ashkelon
+Ashkenaz@Jer.51.27	44.9428	34.1206	1	
+Ashnah@Jos.15.33-	31.5586	34.9761	0	Idhna
+Ashtaroth@Deu.1.4-1Ch	32.8042	36.0158	1	Tell Ashtara
+Ashteroth-karnaim@Gen.14.5-Amo	32.8358	36.035	1	Al Shaykh Saad
+Asia@Act.2.9-Rev	38.4	28.3	1	Asia
+Assos@Act.20.13-	39.4906	26.3367	1	Assos
+Assyria@Gen.2.14-Zec	35.4567	43.2625	1	Assur
+Atad@Gen.50.10-	31.9149	35.5304	1	
+Ataroth-addar@Jos.16.5-	31.8799	35.2175	0	Khirbet Atara
+Ataroth@Jos.16.2-	31.8805	35.2285	0	
+Ataroth@Num.32.3-	31.5753	35.6659	1	Khirbet Ataruz
+Athach@1Sa.30.30	31.6159	34.8783	0	
+Atharim@Num.21.1	30.879	34.7798	0	road between Kadesh-barnea and Arad
+Athens@Act.17.15-2Th	37.9719	23.7267	1	Athens
+Atroth-beth-joab@1Ch.2.54	31.7043	35.2076	0	
+Atroth-shophan@Num.32.35	31.5913	35.6874	0	Rujm Ataruz
+Attalia@Act.14.25	36.8813	30.7036	1	Antalya
+Aven_Valley@Amo.1.5	34.0076	36.2044	0	Baalbek
+Avith@Gen.36.35-1Ch	30.206	35.6019	0	Rujum al Juththa
+Avvim@Jos.18.23	31.9169	35.2611	0	
+Azal@Zec.14.5	31.7608	35.2317	0	Nahal Azal
+Azekah@Jos.10.10-Jer	31.7002	34.9357	1	Tel Azekah
+Azmon@Num.34.4-Jos	30.6875	34.3333	0	Ain Muweileh
+Aznoth-tabor@Jos.19.34	32.7272	35.3844	0	Tel Govel
+Baal-hazor@2Sa.13.23	31.9786	35.2861	1	Jebel Asur
+Baal-meon@Num.32.3-Ezk	31.6795	35.7353	1	Ma‘in
+Baal-perazim@2Sa.5.20-1Ch	31.7419	35.1833	0	Ez Zuhur
+Baal-shalishah@2Ki.4.42	32.1103	35.0118	0	Khirbet Sirisye
+Baal-tamar@Jdg.20.33	31.8315	35.2413	0	Ras et Tawil
+Baal-zephon@Exo.14.2-Num	30.8606	32.1714	0	Tell Defenneh
+Baalah@Jos.15.29	31.1421	34.9122	0	Tulul el Medbah
+Baalah_Mount@Jos.15.11	31.8414	34.7858	0	Mughar
+Baalath-beer@Jos.15.24-1Ch	31.2092	35.1657	0	
+Baalath@1Ki.9.18-2Ch	31.8385	34.7822	0	
+Baalath@Jos.19.44	31.8385	34.7822	0	Al Maghar
+Babylon@Gen.10.10-Rev	32.5433	44.4222	1	
+Bahurim@2Sa.3.16-1Ch	31.7912	35.2569	0	Ras Tumeim
+Balah@Jos.19.3	31.1421	34.9122	0	
+Bamoth-baal@Num.21.28-Jos	31.7318	35.7409	1	
+Bamoth@Num.21.19-	31.7318	35.7409	0	Khirbet el Quweiqiyeh
+Bashan@Num.21.33-Zec	32.7811	35.9347	1	
+Bath-rabbim@Sng.7.4	31.8008	35.8091	1	
+Beautiful_Gate@Act.3.2-	31.7767	35.2342	1	
+Beer-elim@Isa.15.8	31.5719	35.8933	0	
+Beer-lahai-roi@Gen.16.14-	30.6875	34.3333	0	Ain Muweileh
+Beer@Num.21.16	31.5719	35.8933	0	
+Beeroth@Jos.9.17-Neh	32.6082	35.5042	0	El Bira
+Beersheba@Gen.21.14-Amo	31.2447	34.8408	1	Tel Beer Sheva
+Bene-berak@Jos.19.45	32.0367	34.8277	1	Al Khayriyya
+Bene-jaakan@Num.33.31-Deu	30.7918	34.4725	0	
+Benjamin_Gate@Jer.20.2-	31.7767	35.2342	1	
+Benjamin_Gate@Zec.14.10	31.7767	35.2342	1	
+Beracah_Valley@2Ch.20.26	31.6089	35.1716	0	Wadi el Arrub
+Berea@Act.17.10-	40.5183	22.2	1	Veria
+Bered@Gen.16.14	31.097	34.652	0	Haluza
+Berothah@2Sa.8.8-Ezk	33.9353	36.1508	0	
+Besor@1Sa.30.9-	31.4642	34.3757	0	Nahal HaBesor
+Betah@2Sa.8.8	34.3639	36.4156	0	between Baalbek and Kadesh
+Beten@Jos.19.25	32.7641	35.1066	0	Khirbet Ibtin
+Beth-anath@Jos.19.38-Jdg	33.2003	35.4331	0	Safad el Battikh
+Beth-anoth@Jos.15.59	31.5621	35.1262	0	Khirbet Beit Anun
+Beth-arabah@Jos.15.6-1Ch	30.4169	35.1514	1	Arabah
+Beth-arbel@Hos.10.14	32.5587	35.8476	1	Tall Irbid
+Beth-ashbea@1Ch.4.21	31.4558	34.9098	0	Tell Beit Mirsim
+Beth-aven@Jos.7.2-Hos	31.9228	35.2414	1	
+Beth-azmaveth@Ezr.2.24-Neh	31.835	35.2619	0	Hizma
+Beth-barah@Jdg.7.24-Jhn	31.8371	35.5503	0	Al Maghtas
+Beth-biri@1Ch.4.31	31.0067	34.4918	0	Jebel el Biri
+Beth-car@1Sa.7.11	31.895	35.0836	0	
+Beth-dagon@Jos.15.41	31.9836	34.8086	0	Khirbet Dajun
+Beth-dagon@Jos.19.27	32.7226	35.0906	0	Khirbet Jelameh
+Beth-eden@Amo.1.5	36.7014	38.0865	1	Til Barsip
+Beth-eked@2Ki.10.12-	32.4697	35.3563	0	Beit Qad
+Beth-emek@Jos.19.27	32.9658	35.1519	0	Tel Emek
+Beth-ezel@Mic.1.11	31.4685	34.9381	0	Deir al Asal al Fauqa
+Beth-gader@1Ch.2.51	31.6326	35.0921	0	
+Beth-gamul@Jer.48.23	31.4835	35.8999	0	Jumaiyil
+Beth-haccherem@Neh.3.14-Jer	31.7399	35.2169	1	Ramat Rahel
+Beth-haggan@2Ki.9.27	32.4608	35.2987	1	Tell Jenin
+Beth-haram@Num.32.36-Jos	31.8193	35.6719	0	Tall Iktanu
+Beth-hoglah@Jos.15.6-	31.8204	35.5012	0	Deir Hajla
+Beth-horon_Lower@Jos.10.10-2Ch	31.895	35.0836	1	
+Beth-horon_Upper@Jos.16.5-2Ch	31.8858	35.1142	1	Beit Ur al Fauqa
+Beth-jeshimoth@Num.33.49-Ezk	31.7826	35.6213	1	Tell Azeimeh
+Beth-lebaoth@Jos.19.6	31.0067	34.4918	0	
+Beth-merhak@2Sa.15.17	31.0067	34.4918	0	
+Beth-millo@Jdg.9.6-2Ki	32.2136	35.2819	0	
+Beth-nimrah@Num.32.36-Jos	31.9091	35.6387	1	
+Beth-pazzez@Jos.19.21	32.6804	35.4863	0	Hadita
+Beth-pelet@Jos.15.27-Neh	31.3099	34.9078	0	Tell es Saqati
+Beth-peor@Deu.3.29-Jos	31.777	35.7385	0	Khirbet Ayun Musa
+Beth-rehob@Num.13.21-2Sa	34.0089	36.1453	0	
+Beth-shean@Jos.17.11-1Ch	32.5036	35.5031	1	Tel Bet Shean
+Beth-shemesh@Jos.15.10-2Ch	31.7506	34.9747	1	Tel Bet Shemesh
+Beth-shemesh@Jos.19.22	32.6878	35.5252	0	Sheikh esh Shamsawi
+Beth-shemesh@Jos.19.38-Jdg	33.0413	35.3327	0	Tel Rosh
+Beth-shittah@Jdg.7.22	32.5392	35.4072	0	Tel Salwim
+Beth-tappuah@Jos.15.53	31.5386	35.0462	1	Taffuh
+Beth-togarmah@Ezk.27.14-	38.7225	37.2775	0	
+Beth-zur@Jos.15.58-Neh	31.5894	35.0942	1	Khirbet et Tubeiqa
+Bethany@Mat.21.17-Jhn	31.7717	35.2559	1	Al Eizariya
+Bethel@Gen.12.8-Zec	31.9228	35.2414	1	Beitin
+Bethel@Jos.19.4-1Ch	31.345	35.1244	0	Khirbet el Qaryatein
+Bether_Mountain@Sng.2.17	31.73	35.1356	0	
+Bethesda@Jhn.5.2	31.7814	35.2358	1	Pool of Bethesda
+Bethlehem@Gen.35.16-Jhn	31.7043	35.2076	1	Bethlehem
+Bethlehem@Jos.19.15	32.7348	35.1856	1	Beit Lahm
+Bethphage@Mat.21.1-Luk	31.7776	35.2508	0	Et Tur
+Bethsaida@Mat.11.21-Jhn	32.9104	35.631	0	
+Betonim@Jos.13.26	32.0106	35.7107	1	Khirbet Batneh
+Bezek@1Sa.11.8	32.3688	35.3974	1	Khirbet Ibziq
+Bezek@Jdg.1.4-	32.3688	35.3974	0	
+Bezer@Deu.4.43-Jer	31.786	35.9017	0	Umm el Amad
+Bilhah@1Ch.4.29	31.1421	34.9122	0	
+Bithynia@Act.16.7-1Pe	40.5	31	1	Bithynia
+Bor-ashan@1Sa.30.30	31.2814	34.7974	0	
+Bozez@1Sa.14.4	31.8572	35.2871	0	Bozez
+Bozkath@Jos.15.39-2Ki	31.5369	34.9132	0	Ed Dawaimeh
+Bozrah@Gen.36.33-Amo	30.7458	35.6039	1	Buseira
+Broad_Wall@Neh.3.8-	31.7761	35.2319	1	Broad Wall
+Brook_of_Egypt@Num.34.5-Ezk	31.1457	33.8065	1	Wadi al Arish
+Brook_of_the_Arabah@Amo.6.14	31.8014	35.5467	0	Wadi Kofrein
+Brook_of_the_Willows@Isa.15.7	31.027	35.4853	0	Wadi al Hasa
+Buz@Jer.25.23	28.3566	38.988	0	between Dedan and Kedar
+Cabbon@Jos.15.40	31.3503	34.9286	0	
+Cabul@1Ki.9.13	32.8683	35.2114	0	
+Cabul@Jos.19.27	32.8683	35.2114	1	Kabul
+Caesarea@Act.8.40-	32.5	34.8917	1	Caesarea Maritima
+Caesarea_Philippi@Mat.16.13-Mrk	33.2461	35.6933	1	Banias
+Calah@Gen.10.11-	36.0981	43.3289	1	Nimrud
+Caleb_Ephrathah@1Ch.2.24	31.7043	35.2076	0	
+Calneh@Gen.10.10-Amo	36.2926	37.2055	0	
+Canaan@Gen.10.18-Act	32.7667	35.3333	1	Canaan
+Capernaum@Mat.4.13-Jhn	32.8811	35.575	1	Tell Hum
+Caphtor@Deu.2.23-Tit	35.3097	24.8933	1	Crete
+Cappadocia@Act.2.9-1Pe	38.6706	34.8392	1	Cappadocia
+Carchemish@2Ch.35.20-Jer	36.8297	38.015	1	Jerabis
+Carmel@Jos.12.22-Nam	31.4229	35.133	1	Khirbet el Kirmil
+Carmel_Mount@1Ki.18.19-2Ki	32.6725	35.0233	1	Mount Carmel
+Casiphia@Ezr.8.17	32.5433	44.4222	0	
+Cauda@Act.27.16	34.8333	24.0833	1	Gavdos
+Cenchreae@Act.18.18-Rom	37.8843	22.9968	1	Kechries
+Chaldea@Gen.11.28-Act	30.9622	46.1044	1	
+Chebar@Ezk.1.1-	32.1269	45.2308	0	Shatt en Nil
+Chephar-ammoni@Jos.18.24	31.9661	35.2476	0	Khirbet Kafr Ana
+Chephirah@Jos.9.17-Neh	31.8309	35.1068	1	Khirbet el Kefireh
+Cherith@1Ki.17.3-	32.3947	35.5914	0	Wadi al Yabis
+Cherub@Ezr.2.59-Neh	32.5433	44.4222	0	
+Chesalon@Jos.15.10	31.7811	35.0511	1	Kesla
+Chesil@Jos.15.30	31.3273	34.8785	0	
+Chesulloth@Jos.19.12-1Ch	32.6834	35.3242	1	Iksal
+Chilmad@Ezk.27.23	34.8065	48.5162	0	
+Chinnereth@Num.34.11-Jhn	32.8189	35.59	1	Sea of Galilee
+Chinneroth@Jos.11.2-1Ki	32.8694	35.5383	1	Tel Kinrot
+Chios@Act.20.15	38.3725	26.1375	1	Chios
+Chitlish@Jos.15.40	31.5299	34.7896	0	Khirbet Umm al Baqar
+Chorazin@Mat.11.21-Luk	32.9114	35.5639	1	Khirbet Karraza
+Cilicia@Act.6.9-Gal	36.913	34.8921	1	
+City_of_Salt@Jos.15.62	31.7408	35.4586	0	Qumran
+Cnidus@Act.27.7	36.6858	27.375	1	Cnidus
+Colossae@Col.1.2-	37.7866	29.2599	1	Colossae
+Corinth@Act.18.1-2Ti	37.9058	22.8787	1	Corinth
+Corner_Gate@2Ki.14.13-Zec	31.7767	35.2342	1	
+Cos@Act.21.1	36.8153	27.1103	1	Kos
+Cush@Gen.2.13-Act	16.9351	33.7507	1	Meroe
+Cushan@Hab.3.7	28.4947	35.0122	0	
+Cuthah@2Ki.17.24-	32.76	44.6129	1	Tell Ibrahim
+Cyprus@Num.24.24-Act	35	33	1	Cyprus
+Cyrene@Mat.27.32-Act	32.8209	21.8512	1	Cyrene
+Dabbesheth@Jos.19.11	32.6703	35.155	0	Tel Shem
+Daberath@Jos.19.12-1Ch	32.6973	35.3775	1	Horvat Devora
+Dalmatia@2Ti.4.10	43.8128	16.2188	1	Dalmatia
+Damascus@Gen.14.15-Gal	33.5111	36.3064	1	Damascus
+Dan@Gen.14.14-Amo	33.249	35.652	1	Tel Dan
+Dannah@Jos.15.49	31.3698	34.995	0	Khirbet Zanuta
+Debir@Jos.10.38-1Ch	31.4321	35.0149	1	Khirbet Rabud
+Debir@Jos.15.7	31.8164	35.3594	0	Khan el Hatrur
+Decapolis@Mat.4.25-Mrk	32.7167	35.8	1	Decapolis
+Dedan@Isa.21.13-Ezk	26.65	37.9167	1	Al Khuraybah
+Derbe@Act.14.6-	37.3486	33.3615	1	Kerti Hüyük
+Diblathaim@Num.33.46-Jer	31.5022	35.7766	1	Tall Dhiban
+Dibon@Neh.11.25	31.2961	35.1562	0	
+Dibon@Num.21.30-Jer	31.5022	35.7766	1	Tall Dhiban
+Dilean@Jos.15.38	31.5026	34.7583	0	Tel Nagila
+Dimnah@Jos.19.13-1Ch	32.7881	35.3106	1	Rumana
+Dimonah@Jos.15.22	31.5022	35.7766	0	
+Dinhabah@Gen.36.32-1Ch	31.7985	35.7224	0	Khirbet el Muhatta
+Diviners'_Oak@Jdg.9.37	32.2136	35.2819	1	
+Dizahab@Deu.1.1	31.8066	36.0508	0	Ad Duhaybah
+Dophkah@Num.33.12-	29.0367	33.4594	0	Serabit el Khadim
+Dor@Jos.11.2-1Ch	32.6174	34.9164	1	Tel Dor
+Dothan@Gen.37.17-2Ki	32.4135	35.2399	1	Tel Dotan
+Dragon_Spring@Neh.2.13	31.7672	35.236	0	
+Dumah@Isa.21.11	30.7458	35.6039	0	
+Dumah@Jos.15.52	31.4306	34.9861	1	Deir ed Domeh
+Dung_Gate@Neh.2.13-	31.7767	35.2342	1	
+Dura@Dan.3.1	32.32	44.5017	0	Tulul Dura
+East@Jdg.6.3-Ezk	31.9547	35.9343	1	
+East_Gate@Neh.3.29	31.7767	35.2342	1	
+Ebal_Mount@Deu.11.29-Jer	32.234	35.2733	1	Mount Ebal
+Ebenezer@1Sa.4.1-	32.1046	34.9645	0	Izbet Sartah
+Ebez@Jos.19.20	32.6581	35.5058	0	Ain el Habus
+Ecbatana@Ezr.6.2	34.8065	48.5162	1	Tell Hagmatana
+Eden@2Ki.19.12-Ezk	36.7014	38.0865	0	
+Eden@Gen.2.8-Jol	40.3833	44.95	0	Armenia
+Eder@Jos.15.21	31.2808	35.125	0	
+Edom@Gen.32.3-Mal	30.7458	35.6039	1	
+Edrei@Num.21.33-Jos	32.6253	36.1061	1	Daraa
+Eglaim@Isa.15.8	31.1808	35.7126	0	Rujm el Jilimeh
+Eglath-shelishiyah@Isa.15.5-Jer	31.0369	35.4877	0	
+Eglon@Jos.10.3-	31.4918	34.9281	0	Tell Eton
+Egypt@Gen.12.10-Rev	30.1294	31.3075	1	
+Egypt_Sea@Isa.11.15	30.3383	32.3778	0	
+Ekron@Jos.13.3-Zec	31.7775	34.8519	1	Tel Miqne
+El-paran@Gen.14.6	29.5307	35.0	0	
+Elah_Valley@1Sa.17.2-	31.6754	34.998	1	Valley of Elah
+Elam@Gen.14.1-Act	32.1892	48.2578	1	
+Elath@Deu.2.8-2Ch	29.5307	35.0	0	Aqaba
+Elealeh@Num.32.3-Jer	31.8193	35.8283	1	Al ‘Al
+Elim@Exo.15.27-Num	29.2547	32.9158	0	Wadi Gharandal
+Elkosh@Nam.1.1	33.1214	35.3383	0	El Kauzeh
+Ellasar@Gen.14.1-	35.4567	43.2625	0	
+Elon@Jos.19.43	31.8411	35.0236	0	
+Elonbeth-hanan@1Ki.4.9	31.7463	34.9971	0	
+Eltekeh@Jos.19.44-	31.8925	34.7678	0	Tel Shalaf
+Eltekon@Jos.15.59	31.6903	35.1015	0	Khirbet ed Deir
+Eltolad@Jos.15.30-	31.2447	34.8408	0	
+Emek-keziz@Jos.18.21	31.8717	35.4446	0	
+Emmaus@Luk.24.13	31.7929	35.1642	0	Qalunya
+En-dor@Jos.17.11-Psa	32.6436	35.3902	0	Khirbet es Safsafa
+En-gannim@Jos.15.34	31.7476	34.9638	0	Khirbet Umm Jina
+En-gannim@Jos.19.21-1Ch	32.7135	35.4954	0	
+En-haddah@Jos.19.21	32.6804	35.4863	0	Hadita
+En-hakkore@Jdg.15.19	31.7488	35.001	0	
+En-hazor@Jos.19.37	33.1289	35.44	0	Aynata
+En-rogel@Jos.15.7-1Ki	31.7672	35.236	1	Bir Ayub
+En-shemesh@Jos.15.7-	31.7741	35.2701	1	Ein Haud
+Enaim@Gen.38.14-	31.6877	35.0124	0	
+Enam@Jos.15.34	31.715	34.9692	0	
+Eneglaim@Ezk.47.10	31.2806	35.5336	0	Mutraba
+Engedi@Gen.14.7-Ezk	31.45	35.3833	1	Ein Gedi
+Ephah@Isa.60.6	28.4947	35.0122	1	
+Ephes-dammim@1Sa.17.1-1Ch	31.6845	35.0522	0	Khirbet Damun
+Ephesus@Act.18.19-Rev	37.9391	27.3407	1	Ephesus
+Ephraim@2Sa.13.23-Jhn	32.3811	35.7647	1	Ajloun Forest Reserve
+Ephraim_Gate@2Ki.14.13-2Ch	31.7767	35.2342	1	
+Ephraim_Gate@Neh.8.16-	31.7767	35.2342	1	
+Ephron_Mount@Jos.15.9-	31.7969	35.1442	0	Al Qastal
+Erech@Gen.10.10-Ezr	31.3222	45.6361	1	Uruk
+Esau_Mount@Oba.1.8-	30.1843	35.3166	1	
+Esek@Gen.26.20	31.4245	34.6062	0	between Gerar and Beersheba
+Eshan@Jos.15.52	31.5566	35.0335	0	Khirbet et Taiyiba
+Eshcol_Valley@Num.13.23-Deu	31.5251	35.1022	0	
+Eshtaol@Jos.15.33-1Ch	31.7977	34.986	0	Khirbet Deir Shubeib
+Eshtemoa@Jos.15.50-1Ch	31.4008	35.0671	1	As Samu
+Etam@1Ch.4.3-	31.6848	35.1788	0	
+Etam@2Ch.11.6	31.6848	35.1788	1	Khirbet el Khokh
+Etam@Jdg.15.8-	31.7637	35.0258	0	Arak Ismain
+Eth-kazin@Jos.19.13	32.7465	35.3392	0	Kefr Kenna
+Etham@Exo.13.20-Num	30.5475	31.9636	0	
+Ether@Jos.15.42-	31.6159	34.8783	1	Khirbet el Ater
+Euphrates@Gen.2.14-Rev	31.0043	47.442	1	Euphrates River
+Ezel_Stone@1Sa.20.19	31.8231	35.2307	0	
+Ezem@Jos.15.29-1Ch	31.2814	34.7974	0	Khirbet Asan
+Ezion-geber@Num.33.35-2Ch	29.4628	34.8601	0	Jezirat Faraun
+Fair_Havens@Act.27.8	34.9297	24.8003	1	Kaloi Limenes
+Fish_Gate@2Ch.33.14-Zep	31.7767	35.2342	1	
+Forum_of_Appius@Act.28.15	41.4664	12.9975	1	Forum Appii
+Foundation_Gate@2Ch.23.5	31.7767	35.2342	1	
+Fountain_Gate@Neh.2.14-	31.7767	35.2342	1	
+Gaash@Jos.24.30-1Ch	32.0081	35.1073	0	
+Gabbatha@Jhn.19.13	31.7761	35.228	0	
+Galatia@Act.16.6-1Pe	39.2667	32.9833	1	Galatia
+Galilee@Jos.12.23-Act	32.76	35.527	1	Galilee
+Gallim@1Sa.25.44-Isa	31.8154	35.2508	0	Khirbet Kakul
+Gamad@Ezk.27.11	33.6238	35.821	0	
+Gareb@Jer.31.39	31.7767	35.2342	1	
+Gath-hepher@Jos.19.13-2Ki	32.7381	35.3197	1	Tel Gat Hefer
+Gath-rimmon@Jos.19.45-1Ch	32.0917	34.8075	0	Tel Gerisa
+Gath@Jos.11.22-Mic	31.6997	34.8469	1	Tell es Safi
+Gaza@Gen.10.19-Act	31.504	34.4644	1	Tell Harube
+Ge-harashim@1Ch.4.14-Neh	31.95	34.9	0	
+Geba@Jos.18.24-Zec	31.8575	35.2611	1	Jaba
+Gebal@Jos.13.5-Ezk	34.1192	35.6458	1	Byblos
+Gebim@Isa.10.31	31.8075	35.2576	0	
+Gederah@Jos.15.36-1Ch	31.6889	34.9961	0	
+Gederoth@Jos.15.41-2Ch	31.6889	34.9961	0	
+Gederothaim@Jos.15.36	31.6889	34.9961	0	
+Gedor@1Ch.4.39	31.3821	34.6065	0	
+Gedor@Jos.12.13-1Ch	31.6326	35.0921	1	Khirbet Jedur
+Gennesaret@Mat.14.34-Luk	32.8606	35.5072	1	El Ghuweir
+Gerar@Gen.10.19-2Ch	31.3821	34.6065	1	Tel Haror
+Gerasa@Mat.8.28-Luk	32.2723	35.8914	1	Jerash
+Gerizim_Mount@Deu.11.29-Jdg	32.1994	35.2728	1	Mount Gerizim
+Geruth_Chimham@Jer.41.17	31.7043	35.2076	0	
+Geshur@Deu.3.14-1Ch	32.7667	35.7	1	
+Gethsemane@Mat.26.36-Mrk	31.7794	35.2394	1	Gethsemane
+Gezer@Jos.10.33-1Ch	31.8592	34.9192	1	Tel Gezer
+Giah@2Sa.2.24	31.841	35.2795	0	
+Gibbethon@Jos.19.44-1Ki	31.8564	34.8656	1	Tell Melat
+Gibeah@Jos.15.57-2Ch	31.4502	35.0535	0	south of Hebron
+Gibeah@Jos.18.28-Hos	31.8231	35.2307	1	Tel el Ful
+Gibeath-elohim@1Sa.10.5	31.8231	35.2307	0	
+Gibeon@Jos.9.3-Ezk	31.8475	35.1834	1	El Jib
+Gidom@Jdg.20.45	31.8476	35.3051	0	
+Gihon@Gen.2.13-2Ch	31.7729	35.2364	1	Gihon Spring
+Gilboa@1Sa.28.4-2Sa	32.4339	35.4144	1	Mount Gilboa
+Gilboa_Mount@Jdg.7.3-1Ch	32.4339	35.4144	1	Mount Gilboa
+Gilead@Gen.31.21-Zec	32.187	35.6921	1	
+Gilgal@2Ki.2.1-	32.0306	35.225	0	Jiljilyya
+Gilgal@Deu.11.30-Mic	31.8819	35.46	0	Khirbet el Mefjir
+Giloh@Jos.15.51-2Sa	31.4321	35.0149	0	Khirbet Rabud
+Gimzo@2Ch.28.18	31.9297	34.9468	1	Jimzu
+Gittaim@2Sa.4.3-Neh	31.903	34.8899	0	Ras Abu Hamid
+Goah@Jer.31.39	31.7767	35.2342	1	
+Gog@Ezk.38.2-Rev	38.4883	28.0403	1	
+Golan@Deu.4.43-1Ch	32.7811	35.9347	1	Saham al Jawlan
+Golgotha@Mat.27.33-Jhn	31.7784	35.2298	0	Church of the Holy Sepulchre
+Gomorrah@Gen.10.19-Jud	31.2085	35.4492	0	
+Goshen@Gen.45.10-Exo	30.7994	31.8342	1	
+Goshen@Jos.10.41-	31.4076	34.9723	0	
+Gozan@2Ki.17.6-Isa	36.8268	40.0397	1	Tell Halaf
+Great_Sea@Exo.23.31-Ezk	31.8048	34.1703	1	Mediterranean Sea
+Greece@Isa.66.19-Act	38.2	27.5	1	Ionia
+Guard_Gate@Neh.12.39	31.7767	35.2342	1	
+Gur@2Ki.9.27	32.4441	35.2966	0	Khirbet en Najjar
+Gurbaal@2Ch.26.7	30.7458	35.6039	0	
+Habor@2Ki.17.6-1Ch	35.1303	40.4273	1	Khabur River
+Hachilah@1Sa.23.19-	31.4703	35.2228	0	Zahrat al Kula
+Hadad-rimmon@Zec.12.11	32.5244	35.2041	0	Rummanah
+Hadashah@Jos.15.37	31.6269	34.8457	0	between Lachish and Gath
+Hadid@Ezr.2.33-Neh	31.9633	34.9518	1	Al Haditha
+Hadrach@Zec.9.1	35.905	36.7986	0	Tell Afis
+Haeleph@Jos.18.28	31.8025	35.2096	0	
+Halah@2Ki.17.6-1Ch	36.4317	43.1946	0	
+Halak_Mount@Jos.11.17-	30.9144	34.8287	0	Jebel Halaq
+Halhul@Jos.15.58	31.5774	35.1073	1	Halhul
+Hali@Jos.19.25	32.7718	35.1557	0	Tel Alil
+Hall_of_Judgment@1Ki.7.7	31.7767	35.2342	1	
+Hall_of_Pillars@1Ki.7.6	31.7767	35.2342	1	
+Hall_of_the_Throne@1Ki.7.7	31.7767	35.2342	1	
+Hamath@Num.13.21-Zec	35.1365	36.75	1	Hama
+Hammath@Jos.19.28-1Ch	32.7664	35.5506	0	Hamat Tiberias
+Hamon-gog_Valley@Ezk.39.11-	31.7539	35.7152	0	
+Hamonah@Ezk.39.16	31.7539	35.7152	1	
+Hanes@Isa.30.4	29.0856	30.9344	0	
+Hannathon@Jos.19.14	32.7856	35.2569	1	Tel Hanaton
+Hara@1Ch.5.26	36.8268	40.0397	0	
+Haradah@Num.33.24-	30.5066	34.3036	0	Wadi Lussan
+Haran@Gen.11.31-Act	36.8644	39.0328	1	Harran
+Harmon@Amo.4.3	33.4	35.85	0	
+Harod@Jdg.7.1-1Ch	32.5486	35.3558	1	Well of Harod
+Harosheth-hagoyim@Jdg.4.2-	32.7589	35.0903	0	Tel Regev
+Hashmonah@Num.33.29-	31.3099	34.9078	0	
+Hauran@Ezk.47.16-	32.7301	36.3681	1	Hauran
+Havilah@Gen.2.11	32.5433	44.4222	0	
+Havilah@Gen.25.18-1Sa	23	46	0	
+Havvoth-jair@Num.32.41-1Ch	32.5876	35.7256	1	
+Hazar-addar@Num.34.4	30.5834	34.4841	0	Ein Qedeis
+Hazar-enan@Num.34.9-Ezk	34.2294	37.2406	0	Al Qaryatayn
+Hazar-gaddah@Jos.15.27	31.2447	34.8408	0	
+Hazar-shual@Jos.15.28-Neh	31.2447	34.8408	0	
+Hazar-susah@Jos.19.5	31.3445	34.9014	0	
+Hazar-susim@1Ch.4.31	31.3445	34.9014	0	
+Hazer-hatticon@Ezk.47.16	34.2294	37.2406	0	
+Hazeroth@Num.11.35-Deu	28.8969	34.4217	0	Ain el Khadra
+Hazor-hadattah@Jos.15.25	31.3733	35.2336	0	Har Hezron
+Hazor@Jer.49.28-	29.8114	39.8683	0	Dumat al Jandal
+Hazor@Jos.11.1-2Ki	33.0183	35.5692	1	Tel Hazor
+Hazor@Jos.15.23	30.7228	34.6452	0	El Jebariyeh
+Hazor@Jos.15.25	31.345	35.1244	0	
+Hazor@Neh.11.33	31.8322	35.1955	0	Khirbet Hazzur
+Hebron@Gen.13.18-Neh	31.5251	35.1022	1	Tel Rumeida
+Hebron_Valley@Gen.37.14	31.5251	35.1022	1	
+Helam@2Sa.10.16-	32.75	36.2408	0	Alma
+Helbah@Jdg.1.31	33.3178	35.2434	0	
+Helbon@Ezk.27.18	33.6667	36.25	1	Halbun
+Helech@Ezk.27.11	36.913	34.8921	0	
+Heleph@Jos.19.33	32.7247	35.4138	0	Khirbet Irbadeh
+Helkath-hazzurim@2Sa.2.16	31.8475	35.1834	0	
+Helkath@Jos.19.25-1Ch	32.7589	35.0903	0	
+Hena@2Ki.18.34-Isa	34.3686	41.9819	0	Anah
+Hepher@Jos.12.17-1Ki	32.4428	35.2177	0	Tell el Muhaffar
+Heres@Jdg.8.13	31.9547	35.9343	0	Transjordan
+Hereth@1Sa.22.5	31.6141	35.0431	0	Kharas
+Hermon_Mount@Deu.3.8-Ezk	33.4	35.85	1	
+Heshbon@Num.21.25-Jer	31.8008	35.8091	1	Tell Hesban
+Heshmon@Jos.15.27	31.3099	34.9078	0	
+Hethlon@Ezk.47.15-	34.6031	36.1336	0	Haitla
+Hierapolis@Col.4.13	37.9266	29.1274	1	Hierapolis
+Hobah@Gen.14.15	34.25	37.0667	0	Hoba
+Holon@Jer.48.21	31.1806	35.7014	0	
+Holon@Jos.15.51-1Ch	31.6622	35.0305	0	Khirbet Alin
+Holy_Place@Exo.26.33-Heb	31.7778	35.2356	1	
+Hor-haggidgad@Num.33.32-Deu	30.1142	34.7115	0	Wadi Khadakhid
+Hor_Mount@Num.20.22-Deu	30.8321	35.0569	0	Har Zin
+Hor_Mount@Num.34.7-	33.4	35.85	0	
+Horem@Jos.19.38	33.2217	35.4644	0	
+Horesh@1Sa.23.15-	31.4503	35.1274	0	Khirbet Khureise
+Horonaim@2Sa.13.34-Jer	31.09	35.6419	0	El Iraq
+Horse_Gate@Neh.3.28-Jer	31.7767	35.2342	1	
+Hosah@Jos.19.29	33.2367	35.2152	0	Tell Rachidiyeh
+House_of_the_Forest@1Ki.7.2-Isa	31.7767	35.2342	1	
+Hukkok@Jos.19.34	32.8643	35.2634	0	Khirbet el Jemeijimeh
+Humtah@Jos.15.54	31.5251	35.1022	0	
+Ibleam@Jos.17.11-1Ch	32.4462	35.292	1	Khirbet Belameh
+Iconium@Act.13.51-2Ti	37.8722	32.4923	1	Konya
+Idalah@Jos.19.15	32.7258	35.1834	0	Khirbet el Huwarah
+Idumea@Mrk.3.8	31.5251	35.1022	1	
+Iim@Jos.15.29	31.3648	34.9206	0	Deir al Ghawi
+Ijon@2Sa.24.6-2Ch	33.249	35.652	1	Tel Dan
+Illyricum@Rom.15.19	43.5394	16.4831	1	
+Immer@Ezr.2.59-Neh	32.5433	44.4222	0	
+India@Est.1.1-	23.9944	67.4308	1	Indus River
+Iphtah@Jos.15.43	31.5746	35.0124	0	Tarqumiyeh
+Iphtahel_Valley@Jos.19.14-	32.7712	35.143	0	Wadi el Melek
+Ir-nahash@1Ch.4.12	31.6157	34.9217	0	Dayr Nakhkhas
+Irpeel@Jos.18.27	31.8706	35.1922	0	Rafat
+Italy@Act.10.1-Heb	41.8922	12.4852	1	
+Ithlah@Jos.19.42	31.8411	35.0236	0	
+Ithnan@Jos.15.23	30.6127	34.7325	0	Mesudat Har Hemet
+Ivvah@2Ki.17.24-Isa	34.6847	36.6906	0	
+Iye-abarim@Num.21.11-	30.956	35.7795	0	Medeineh
+Iyim@Num.33.45	30.956	35.7795	0	Medeineh
+Jabbok@Gen.32.22-Jdg	32.1153	35.5431	1	Zarqa River
+Jabesh@Jdg.21.8-1Ch	32.4024	35.6823	0	Tell el Maqlub
+Jabez@1Ch.2.55	31.7043	35.2076	0	
+Jabneel@Jos.15.11-2Ch	31.866	34.7463	1	Yibna
+Jabneel@Jos.19.33	32.7133	35.5125	0	Tel Yin’am
+Jagur@Jos.15.21	31.2328	34.9867	0	Tel Ira
+Jahaz@Num.21.23-Jer	31.5883	35.9079	0	Khirbet el Medeiyineh
+Jair@Jos.13.30	32.5876	35.7256	1	
+Janim@Jos.15.53	31.5159	35.1642	0	Bani Nai’im
+Janoah@2Ki.15.29	33.2602	35.3026	0	Yanouh
+Janoah@Jos.16.6-	32.158	35.3613	0	Khirbet Yanun
+Japhia@Jos.19.12	32.687	35.2754	1	Yafa
+Jarmuth@Jos.10.3-Neh	31.7083	34.975	1	Tel Yarmuth
+Jarmuth@Jos.21.29	32.5956	35.5214	1	
+Jattir@Jos.15.48-1Ch	31.3525	35.0161	1	Khirbet Attir
+Jazer@Num.21.32-Jer	31.9445	35.8301	0	Khirbet Sara
+Jazer_Sea@Jer.48.32	32.0064	35.735	0	
+Jehud@Jos.19.45	32.0308	34.8903	0	Yehud
+Jekabzeel@Neh.11.25	31.2862	34.9323	0	Khirbet Hora
+Jericho@Num.22.1-Heb	31.8717	35.4446	1	Tell es Sultan
+Jericho_Valley@Deu.34.3	31.8717	35.4446	1	Tell es Sultan
+Jeruel@2Ch.20.16	31.5797	35.3092	1	Jeruel
+Jerusalem@Gen.14.18-Rev	31.7767	35.2342	1	
+Jeshanah@2Ch.13.19	31.9986	35.2603	1	Burj el Isaneh
+Jeshimon@1Sa.23.19-	31.4703	35.2228	1	
+Jeshua@Neh.11.26	31.2764	34.9903	0	Tel Yeshua
+Jetur@1Ch.5.19-Luk	33.4	35.85	1	
+Jezreel@2Sa.4.4	32.5579	35.328	1	Tel Yizre’el
+Jezreel@Jos.15.56-2Sa	32.5579	35.328	1	Tel Yizre’el
+Jezreel@Jos.19.18-Hos	32.5579	35.328	1	Tel Yizre’el
+Jezreel_Valley@Jos.17.16-Hos	32.5964	35.2419	1	Jezreel Valley
+Jogbehah@Num.32.35-Jdg	32.0135	35.8558	0	Khirbet Jubeiha
+Jokdeam@Jos.15.56	31.462	35.1185	0	Khirbet er Raqqa
+Jokneam@Jos.12.22-1Ki	32.6641	35.1083	1	Tel Yokneam
+Joktheel@Jos.15.38	31.5653	34.8492	0	
+Joppa@Jos.19.46-Act	32.0545	34.753	1	Jaffa
+Jordan@Gen.13.10-Jhn	31.7614	35.5583	1	Jordan River
+Jotbah@2Ki.21.19	32.8319	35.2781	0	Khirbet Shifat
+Jotbathah@Num.33.33-Deu	29.4925	34.8969	0	Taba
+Judea@Ezr.9.9-1Th	31.7767	35.2342	1	
+Juttah@Jos.15.55-	31.4478	35.09	1	Yatta
+Kabzeel@Jos.15.21-1Ch	31.2862	34.9323	0	Khirbet Hora
+Kadesh@Gen.14.7-Psa	30.6483	34.4222	1	Ain el Qudeirat
+Kain@Num.24.22-Jos	31.4963	35.1515	0	Khirbet Bani Dar
+Kamon@Jdg.10.5	32.5876	35.7256	0	Qamm
+Kanah@Jos.16.8-	32.127	34.8954	0	Wadi Qana
+Kanah@Jos.19.28-Jhn	32.8222	35.3027	1	Horbat Qana
+Karka@Jos.15.3	30.6667	34.3667	0	Ain Qoseimeh
+Karkor@Jdg.8.10	31.3631	37.5428	0	Al Qarqar
+Kartan@Jos.21.32	33.1119	35.4625	0	Khirbet el Qureiyeh
+Kedemoth@Deu.2.26-1Ch	31.5318	35.8803	0	Aleiyan
+Kedesh@Jos.12.22-1Ch	33.1116	35.5295	1	Tel Kedesh
+Kehelathah@Num.33.22-	30.1931	34.4211	0	
+Keilah@Jos.15.44-Neh	31.6137	35.0036	1	Khirbet Qila
+Kenath@Num.21.30-1Ch	32.7562	36.619	0	Qanawat
+Kerioth-hezron@Jos.15.25	31.345	35.1244	0	Khirbet el Qaryatein
+Kibroth-hattaavah@Num.11.34-Deu	28.7887	34.2754	0	Erweis el Ebeirig
+Kibzaim@Jos.21.22-1Ch	32.1399	35.485	0	
+Kidron@2Sa.15.23-Jhn	31.7803	35.24	1	Kidron River
+Kinah@Jos.15.22	31.2092	35.1657	0	Horbat Uza
+King's_Highway@Num.20.17-	31.9547	35.9343	1	King’s Highway
+King's_Valley@Gen.14.17-2Sa	31.7672	35.236	0	intersection of Kidron Valley and Valley of Hinnom
+Kir@1Sa.22.3-Jer	31.1806	35.7014	1	Kerak
+Kiriath-huzoth@Num.22.39	31.5022	35.7766	0	
+Kiriath-jearim@Jos.9.17-Jer	31.809	35.1038	1	
+Kiriathaim@1Ch.6.76	33.1119	35.4625	0	
+Kiriathaim@Gen.14.5-Amo	31.5406	35.6861	1	
+Kishion@Jos.19.20-1Ch	32.6614	35.3931	0	
+Kishon@Jdg.4.7-Psa	32.8167	35.0333	1	Kishon River
+Kitron@Jos.19.15-Jdg	32.6256	35.0322	0	
+Koa@Ezk.23.23	34.3875	47.1321	0	
+Kue@1Ki.10.28-2Ch	37	35.325	1	Adana
+Laban@Deu.1.1	29.9932	34.704	0	
+Lachish@Jos.10.3-Mic	31.5653	34.8492	1	Tell ed Duweir
+Lahmam@Jos.15.40	31.5718	34.896	0	Horbat Lehem
+Laishah@Isa.10.30	31.7986	35.2483	0	Isawiya
+Lakkum@Jos.19.33	32.6983	35.5519	0	Horbat Kush
+Laodicea@Col.2.1-Rev	37.8358	29.1075	1	Laodicea on the Lycus
+Lasea@Act.27.8	34.9406	24.8111	1	Lasaea
+Lasha@Gen.10.19-Num	31.6181	35.5672	0	Wadi Zerqa Main
+Lasharon@Jos.12.18	32.4	34.883	0	
+Lebanon@Deu.1.7-Zec	33.54	35.5836	1	Jezzine
+Lebanon_Mount@Jdg.3.3	34.2997	36.1164	1	Mount Lebanon
+Lebanon_Valley@Jos.11.17-	34.0089	36.1453	0	Beqaa Valley
+Lebaoth@Jos.15.32	31.0067	34.4918	0	
+Lebonah@Jdg.21.19	32.0591	35.2498	0	Khan el Lubban
+Lehi@Jdg.15.9-2Sa	31.7488	35.001	0	Khirbet es Siyyagh
+Libnah@Jos.10.29-Jer	31.6299	34.8735	0	Tell Bornat
+Libnah@Num.33.20-	29.9932	34.704	0	Wadi el Beidha
+Libya@2Ch.12.3-Act	32.8209	21.8512	1	
+Lo-debar@Jos.13.26-Amo	32.6839	35.6299	0	
+Lod@1Ch.8.12-Act	31.95	34.9	1	Lod
+Luhith@Isa.15.5-Jer	31.1379	35.6222	0	Kathrabba
+Luz@Jdg.1.26	33.4603	35.5356	0	Luweizeh
+Lycaonia@Act.14.6-	38	33	1	Lycaonia
+Lycia@Act.27.5	36.7333	29.9	1	Lycia
+Lystra@Act.14.6-2Ti	37.6017	32.3384	1	Tel Lystra
+Maacah@Deu.3.14-1Ch	33.2581	35.581	1	
+Maarath@Jos.15.59	31.6207	35.1135	0	Khirbet Qufin
+Maareh-geba@Jdg.20.33	31.8231	35.2307	1	
+Macedonia@Act.16.9-Tit	41.6	22.54	1	Macedonia
+Machpelah@Gen.23.9-	31.5247	35.1108	0	Cave of the Patriarchs
+Madmannah@Jos.15.31-1Ch	31.3503	34.9286	0	Khirbet Tatrit
+Madmen@Jer.48.2	31.2918	35.7048	0	Dimnah
+Madmenah@Isa.10.31	31.8201	35.2232	0	Shufat
+Madon@Jos.11.1-	33.0768	35.4324	0	
+Magadan@Mat.15.39-Jhn	32.8271	35.5136	0	
+Magbish@Ezr.2.30	31.6382	34.9532	0	Khirbet el Makhbiyeh
+Magog@Ezk.38.2-Rev	38.4883	28.0403	0	
+Mahanaim@Gen.32.2-1Ch	32.1857	35.6867	1	Tell edh Dhahab el Gharbi
+Mahaneh-dan@Jdg.13.25-	31.778	34.9989	0	between Eshtaol and Zorah
+Makaz@1Ki.4.9	31.827	34.9322	0	Deir Muheisin
+Makheloth@Num.33.25-	30.1931	34.4211	0	Kuntillet Ajrud
+Makkedah@Jos.10.10-	31.5347	34.9666	0	Khirbet el Qom
+Malta@Act.28.1	35.9335	14.4117	1	Malta
+Mamre@Gen.13.18-	31.5565	35.1053	1	Ramat el Khalil
+Manahath@Jdg.20.43-1Ch	31.7537	35.189	0	El Malha
+Maon@Jos.15.55-1Sa	31.4094	35.1338	1	Tel Main
+Marah@Exo.15.23-Num	29.346	32.9428	0	Ain Hawarah
+Mareal@Jos.19.11	32.6543	35.1687	0	Tell Thorah
+Mareshah@Jos.15.44-Mic	31.593	34.8982	1	Tel Maresha
+Maroth@Mic.1.12	31.6207	35.1135	0	
+Masrekah@Gen.36.36-1Ch	29.9469	35.4636	0	Jebel el Musraq
+Massah@Exo.17.7-Psa	28.6231	33.8803	0	
+Mattanah@Num.21.18-	31.5883	35.9079	0	Khirbet el Medeiyineh
+Me-jarkon@Jos.19.46	32.1039	34.7758	0	Yarkon River
+Mearah@Jos.13.4	33.54	35.5836	0	Jezzine
+Meconah@Neh.11.28	31.3503	34.9286	0	
+Medeba@Num.21.30-Isa	31.7161	35.7955	1	Madaba
+Media@2Ki.17.6-Act	34.8065	48.5162	1	
+Megiddo@Jos.12.21-Rev	32.5853	35.1844	1	Tel Megiddo
+Memphis@Isa.19.13-Hos	29.8488	31.253	1	Memphis
+Mephaath@Jos.13.18-Jer	31.4997	35.9197	0	Umm ar Rasas
+Meribah@Exo.17.7-Psa	28.6231	33.8803	1	
+Meribah@Num.20.13-Ezk	30.6483	34.4222	1	
+Merom@Jos.11.5-	33.0768	35.4324	0	Tell el Khirbeh
+Meroz@Jdg.5.23	33.0322	35.5299	0	Khirbet Marus
+Mesha@Gen.10.30	29.6109	41.552	0	Massa
+Meshech-Tubal@Ezk.32.26	39.655	31.9942	1	Gordion
+Meshech@Psa.120.5-Ezk	39.655	31.9942	1	Gordion
+Mesopotamia@Gen.24.10-Act	36.8644	39.0328	1	
+Michmash@1Sa.13.2-Isa	31.8728	35.2769	1	Mukhmas
+Michmethath@Jos.16.6-	32.1772	35.2672	0	Khirbet en Nabi
+Middin@Jos.15.61	31.7415	35.4059	0	Khirbet Abu Tabaq
+Midian@Gen.36.35-Act	28.4947	35.0122	1	
+Migdal-el@Jos.19.38	33.2217	35.4644	0	Majdel Selem
+Migdal-gad@Jos.15.37	31.5372	34.9019	0	Khirbet el Mejdeleh
+Migdol@Exo.14.2-Ezk	30.9648	32.4929	0	
+Migron@1Sa.14.2-Isa	31.8692	35.2681	0	
+Miletus@Act.20.15-2Ti	37.5311	27.2756	1	Miletus
+Millo@2Sa.5.9-Isa	31.7767	35.2342	1	
+Minni@Jer.51.27	36.5703	46.2753	1	Qalaichi
+Minnith@Jdg.11.33-Ezk	31.8202	35.8747	0	Umm el Hanafish
+Misgab@Jer.48.1	31.1806	35.7014	0	
+Mishal@Jos.19.26-1Ch	32.8728	35.1513	0	Tell Keisan
+Misrephoth-maim@Jos.11.8-	33.3384	35.245	0	Litani River
+Mithkah@Num.33.28-	30.6406	34.4111	0	
+Mitylene@Act.20.14	39.1105	26.547	1	ancient theater at Mitylene
+Mizar_Mount@Psa.42.6	33.4	35.85	0	
+Mizpah@Jos.18.26-Jhn	31.8851	35.2164	1	Tell en Nasbeh
+Mizpeh@Jos.15.38	31.5026	34.7583	0	Tel Nagila
+Mizpeh_Valley@Jos.11.3-	33.4	35.85	1	
+Moab@Gen.19.37b-Zep	31.1806	35.7014	1	
+Moab_Plains@Num.22.1-Jos	31.8402	35.6737	1	
+Moladah@Jos.15.26-Neh	31.2573	34.9214	0	Khirbet el Waten
+Moreh@Gen.12.6-Deu	32.2136	35.2819	0	
+Moreh@Jdg.7.1	32.6176	35.3487	1	Givat HaMoreh
+Moresheth@Jer.26.18-Mic	31.6334	34.9166	1	Tel Goded
+Moriah_Mount@Gen.22.2-2Ch	31.7778	35.2356	1	Mount Moriah
+Mortar@Zep.1.11	31.7767	35.2342	1	
+Moserah@Deu.10.6	30.8321	35.0569	0	
+Moseroth@Num.33.30-	30.8321	35.0569	0	
+Most_Holy_Place@1Ki.6.16-Heb	31.7778	35.2356	1	
+Mozah@Jos.18.26	31.7929	35.1642	0	Qalunya
+Muster_Gate@Neh.3.31	31.7767	35.2342	1	
+Myra@Act.27.5	36.2592	29.9853	1	Myra
+Mysia@Act.16.7-	40	28.5	1	Mysia
+Naamah@Jos.15.41	31.5653	34.8492	0	
+Naaran@Jos.16.7-1Ch	31.8935	35.4248	1	
+Nahalol@Jos.19.15-Jdg	32.6791	35.197	0	Horbat Sefan
+Nain@Luk.7.11	32.6307	35.3501	1	Nein
+Naioth@1Sa.19.18-	31.8543	35.2316	1	
+Naphath@Jos.17.11	32.6174	34.9164	0	
+Nazareth@Mat.2.23-Act	32.7021	35.2977	1	Nazareth
+Neah@Jos.19.13-	32.8926	35.2219	0	Khirbet Yanin
+Neapolis@Act.16.11	40.935	24.415	1	Kavala
+Neballat@Neh.11.34	31.9864	34.9589	1	Beit Nabala
+Nebo@Ezr.2.29-Neh	31.6072	35.0367	0	Nuba
+Nebo@Num.32.3-Jer	31.7491	35.7439	0	Khirbet al Mukhayyat
+Nebo_Mount@Num.27.12-Jer	31.7539	35.7152	1	Abarim
+Negeb@Gen.12.9-Zec	31.2447	34.8408	1	
+Nephtoah@Jos.15.9-	31.7944	35.1966	1	Lifta
+Netaim@1Ch.4.23	31.6788	34.9339	0	Khirbet en Nuweiti
+Netophah@2Sa.23.28-Jer	31.6676	35.221	0	Khirbet Badd Faluh
+New_Gate@Jer.26.10-	31.7767	35.2342	1	
+Nezib@Jos.15.43	31.5859	35.0098	1	Khirbet Beit Nesib esh Sharqiyyeh
+Nibshan@Jos.15.62	31.6994	35.3814	0	Khirbet el Maqari
+Nicopolis@Tit.3.12-	39.0235	20.7374	1	Nicopolis
+Nile@Gen.41.1-Zec	31.4653	30.3667	1	Nile River
+Nimrim@Isa.15.6-Jer	31.1336	35.5267	0	Wadi en Numeirah
+Nineveh@Gen.10.11-Luk	36.3594	43.1528	1	Nineveh
+Nob@1Sa.21.1-Isa	31.7925	35.2442	0	Ras el Mesharif
+Oboth@Num.21.10-	30.6167	35.19	0	Ein Weibeh
+Olives_Mount@2Sa.15.30-Act	31.7779	35.2457	1	Mount of Olives
+On@Gen.41.45-Ezk	30.1294	31.3075	1	Ain Shams
+Ono@1Ch.8.12-Neh	32.0272	34.8681	1	Kafr Ana
+Ophel@2Ch.27.3-Neh	31.7753	35.2362	1	Ophel
+Ophir@1Ki.9.28-Isa	18.2167	42.5	0	southwestern Arabia
+Ophni@Jos.18.24	31.9619	35.2156	0	Jifna
+Ophrah@Jos.18.23-Mic	31.9544	35.3003	1	Taybeh
+Ophrah@Jos.19.19-Jdg	32.6057	35.29	0	Afula
+Paddan@Gen.25.20-Hos	36.8644	39.0328	0	
+Pamphylia@Act.2.10-	37	31	1	Pamphylia
+Paphos@Act.13.6-	34.7557	32.4042	1	New Paphos
+Parah@Jos.18.23	31.8348	35.3105	0	Khirbet Ein Fara
+Paran@Gen.21.21-1Ki	30.3032	34.7767	1	Paran
+Paran_Mount@Deu.33.2-Hab	28.5397	33.9733	0	
+Parbar@1Ch.26.18	31.7767	35.2342	1	
+Parvaim@2Ch.3.6	16.8719	43.7114	0	Farwah
+Patara@Act.21.1	36.2603	29.3142	1	Patara
+Pathros@Isa.11.11-Ezk	24.1	32.7	1	Upper Egypt
+Patmos@Rev.1.9	37.325	26.5417	1	Patmos
+Pau@Gen.36.39-1Ch	31.1214	35.19	0	Wadi Fai
+Pelusium@Ezk.30.15-	31.0425	32.5461	1	Tell el Farama
+Peniel@Gen.32.30-1Ki	32.187	35.6921	1	Tell edh Dhahab esh Sherqiyeh
+People's_Gate@Jer.17.19	31.7767	35.2342	1	
+Peor@Num.23.28-Jos	31.777	35.7385	1	
+Perazim_Mount@Isa.28.21	31.7852	35.2047	0	
+Perez-uzza@1Ch.13.11	31.7767	35.2342	1	
+Perga@Act.13.13-	36.9604	30.8537	1	Perga
+Pergamum@Rev.1.11-	39.1322	27.1842	1	Pergamon
+Persia@2Ch.36.20-Dan	34.8065	48.5162	1	
+Pethor@Num.22.5-Deu	36.7014	38.0865	1	
+Pharpar@2Ki.5.12	33.3136	36.0555	1	Awaj River
+Philadelphia@Rev.1.11-	38.35	28.5167	1	Alaşehir
+Philippi@Act.16.12-1Th	41.0121	24.2846	1	Philippi
+Philistia@Gen.21.32-Zec	31.6639	34.5458	1	
+Phoenicia@Act.11.19-	33.2708	35.1961	1	
+Phoenix@Act.27.12	35.2	24.0722	0	Finikas
+Phrygia@Act.2.10-1Ti	39	31	1	Phrygia
+Pi-beseth@Ezk.30.17	30.5728	31.51	1	Tell Basteh
+Pi-hahiroth@Exo.14.2-Num	30.8606	32.1714	0	
+Pirathon@Jdg.12.13-1Ch	32.1906	35.1658	1	Farata
+Pisgah@Num.21.20-Jos	31.7678	35.7256	0	Rujm Siyaghah
+Pishon@Gen.2.11	17.1197	42.4164	0	Wadi Baysh
+Pisidia@Act.13.14-	38.3061	31.1892	1	
+Pithom@Exo.1.11	30.5475	31.9636	0	Tell er Retaba
+Pontus@Act.2.9-1Pe	40.68	37.83	1	Pontus
+Potsherd_Gate@Jer.19.2	31.7767	35.2342	0	
+Punon@Num.33.42-	30.6277	35.4936	1	Khirbet Faynan
+Puteoli@Act.28.13	40.8261	14.1206	1	Pozzuoli
+Raamah@Ezk.27.22	17.4773	44.1794	0	
+Raamses@Exo.1.11	30.7994	31.8342	1	Qantir
+Rabbith@Jos.19.20	32.6973	35.3775	0	
+Rakkath@Jos.19.35-Jhn	32.7736	35.5442	1	Tiberias
+Rakkon@Jos.19.46	32.1308	34.7873	0	Tell er Reqqeit
+Ramah@Jos.18.25-Mat	31.8543	35.2316	1	Al Ram
+Ramah@Jos.19.29	33.1108	35.3106	0	Ramyah
+Ramah@Jos.19.36	32.9262	35.4011	0	Khirbet Zeitun er Rameh
+Ramath-lehi@Jdg.15.17	31.7488	35.001	1	
+Rameses@Gen.47.11-Num	30.7994	31.8342	1	Qantir
+Ramoth@Gen.31.47-Hos	32.4999	36.015	1	Tall er Rumeith
+Recah@1Ch.4.12	31.7043	35.2076	0	
+Red_Sea@Exo.10.19-Heb	28.75	34.75	1	Gulf of Aqaba
+Rehob@Jos.19.28	33.1144	35.2908	0	Tell el Balat
+Rehob@Jos.19.30-1Ch	32.9014	35.1694	0	Tell Bir el Gharbi
+Rehoboth@Gen.26.22	31.0311	34.5658	0	Ruheibeh
+Rehoboth@Gen.36.37-1Ch	30.9332	35.6109	0	Ras Rihab
+Rekem@Jos.18.27	31.8706	35.1922	0	
+Remeth@Jos.19.21-1Ch	32.5956	35.5214	1	
+Rephaim_Valley@Jos.15.8-Isa	31.7632	35.2191	1	Valley of Rephaim
+Rephidim@Exo.17.1-Num	28.6231	33.8803	0	Wadi Rufaiyil
+Resen@Gen.10.12	36.1437	43.3145	0	Qaryat as Salamiyah
+Rezeph@2Ki.19.12-Isa	35.6278	38.7564	0	Resafa
+Rhegium@Act.28.13	38.1088	15.6441	1	Reggio Calabria
+Rhodes@Act.21.1	36.4402	28.2109	0	Rhodes
+Riblah@2Ki.23.33-Ezk	34.4595	36.5726	1	Rableh
+Riblah@Num.34.11	33.5369	36.3661	0	Arbin
+Rimmon-perez@Num.33.19-	29.5402	34.6543	0	Naqb al Biyar
+Rimmon@Jdg.20.45-	31.8476	35.3051	0	El Jai Cave
+Rimmon@Jos.15.32-1Ch	31.3833	34.8656	0	Tel Halif
+Rissah@Num.33.21-	28.026	35.248	0	Sharma
+Rithmah@Num.33.18-	29.0337	34.1255	0	Wadi Ratamah
+Rock_of_Escape@1Sa.23.28	31.4515	35.2329	0	Wadi Malaqi
+Rogelim@2Sa.17.27-	32.5279	35.7806	0	Zaharet
+Rome@Jhn.11.48-Phm	41.8922	12.4852	1	Rome
+Sahar@Ezk.27.18	33.5508	36.1397	0	Sahl as Sahra
+Salamis@Act.13.5	35.1849	33.9019	1	Salamis
+Salecah@Deu.3.10-1Ch	32.4939	36.7105	1	Salkhad
+Salim@Jhn.3.23	32.3992	35.5264	0	Tel Shalem
+Salmone@Act.27.7	35.316	26.3116	1	Cape Sideros
+Salt_Sea@Gen.14.3-2Ki	31.5	35.5	1	Dead Sea
+Salt_Valley@2Sa.8.13-Psa	31.0505	35.4063	0	Es Sebkha
+Samaria@1Ki.13.32-Act	32.2761	35.195	1	Samaria
+Samos@Act.20.15	37.75	26.8333	1	Samos
+Samothrace@Act.16.11	40.45	25.5833	1	Samothraki
+Sansannah@Jos.15.31	31.3445	34.9014	1	Khirbet esh Shamsaniyat
+Sarid@Jos.19.10-	32.6604	35.2342	1	Tel Shadud
+Seba@Psa.72.10-Isa	15.3483	44.2064	1	Sheba
+Sebam@Num.32.3	31.7824	35.7613	0	Qarn al Qubish
+Secacah@Jos.15.61	31.7168	35.3916	0	Khirbet es Samrah
+Second_Quarter@2Ki.22.14-Zep	31.7767	35.2342	1	
+Secu@1Sa.19.22	31.9374	35.1447	1	between Gibeah and Ramah
+Seir@Gen.14.6-Ezk	30.1843	35.3166	1	Jebel esh Shera
+Seir_Mount@Deu.1.2-Ezk	30.1843	35.3166	1	Jebel esh Shera
+Seir_Mount@Jos.15.10	31.7966	35.0653	0	Shoresh
+Seirah@Jdg.3.26	31.9878	35.3332	0	hills of Ephraim
+Sela@Jdg.1.36-Isa	30.7809	35.5745	0	Sela
+Seleucia@Act.13.4	36.124	35.922	1	Seleucia Pieria
+Senaah@Ezr.2.35-Neh	31.9472	35.3997	0	
+Seneh@1Sa.14.4	31.8531	35.2862	1	Seneh
+Sephar@Gen.10.30	14.2139	44.4029	0	Zafar
+Sepharad@Oba.1.20-Rev	38.4883	28.0403	1	Sardis
+Sepharvaim@2Ki.17.24-Isa	34.4011	36.6364	0	
+Shaalbim@Jos.19.42-1Ch	31.8698	34.9871	1	Salbit
+Shaalim@1Sa.9.4	31.9544	35.3003	0	
+Shaaraim@Jos.15.36-1Sa	31.7355	35.0276	0	Khirbet es Sira
+Shahazumah@Jos.19.22	32.5418	35.3666	0	El Karm
+Shalishah@1Sa.9.4	32.1525	35.0442	0	
+Shallecheth@1Ch.26.16	31.7767	35.2342	0	
+Shamir@Jdg.10.1-	32.2761	35.195	0	
+Shamir@Jos.15.48	31.4184	34.9318	0	Khirbet Sumara
+Shaphir@Mic.1.11	31.7132	34.7042	0	Tell as Sawafir
+Sharon@1Ch.27.29-Act	32.4	34.883	1	Sharon Plain
+Sharon@1Ch.5.16	31.9547	35.9343	0	Transjordan
+Sharuhen@Jos.15.32-1Ch	31.467	34.4041	0	
+Shaveh@Gen.14.5-	31.5406	35.6861	1	
+Sheba@1Ki.10.1-Luk	15.3483	44.2064	1	Sheba
+Shebarim@Jos.7.5	31.9073	35.3106	0	western cliff of Wadi Makkuk
+Shechem@Gen.12.6-Act	32.2136	35.2819	1	Tell Balatah
+Sheep_Gate@Neh.3.1-Jhn	31.7767	35.2342	1	
+Shelah@Neh.2.14-Jhn	31.7706	35.235	1	Pool of Siloam
+Shema@Jos.15.26	31.2447	34.8408	0	
+Shen@1Sa.7.12	31.9986	35.2603	0	
+Shepham@Num.34.10-	34.3967	36.3871	1	
+Shephelah@Deu.1.7-Zec	31.6917	34.875	1	Shephelah
+Shepher_Mount@Num.33.23-	30.5066	34.3036	0	
+Shihor-libnath@Jos.19.26	32.8167	35.0333	0	mouth of the Kishon River
+Shikkeron@Jos.15.11	31.8215	34.812	0	Tell el Ful
+Shiloh@Jos.18.1-Jer	32.0557	35.2895	1	Khirbet Seilun
+Shimron@Jos.11.1-	32.7039	35.2133	1	Tel Shimron
+Shinar@Gen.10.10-Zec	32.5433	44.4222	1	
+Shion@Jos.19.19	32.6542	35.5069	0	Sirin
+Shittim@Num.25.1-Mic	31.8402	35.6737	1	
+Shittim_Valley@Jol.3.18	31.6671	35.4486	0	Wadi en Nar
+Shoa@Ezk.23.23	31.0043	47.4421	0	
+Shual@1Sa.13.17	31.9544	35.3003	0	
+Shunem@Jos.19.18-2Ki	32.6056	35.3343	1	Sulam
+Shur@Gen.16.7-1Sa	30.4933	32.9567	0	Ar Ruwaysat
+Sibmah@Num.32.38-Jer	31.7824	35.7613	0	Qarn al Qubish
+Sibraim@Ezk.47.16	34.4011	36.6364	0	between Damascus and Hamath
+Siddim_Valley@Gen.14.3-	31.2085	35.4492	0	south of the Lisan
+Sidon@Gen.10.19-Act	33.561	35.3719	1	Sandikli archaeological site in Sidon
+Silla@2Ki.12.20	31.7767	35.2342	1	
+Sin@Exo.16.1-Num	29.1478	33.5367	0	Debbet er Ramleh
+Sinai@Exo.3.1-Gal	28.5397	33.9733	1	
+Sinai_Wilderness@Exo.19.1-Num	28.5397	33.9733	1	
+Siphmoth@1Sa.30.28	31.4008	35.0671	1	
+Sirah@2Sa.3.26	31.5419	35.0988	0	Ain Sarah
+Sitnah@Gen.26.21	31.0311	34.5658	0	
+Smyrna@Rev.1.11-	38.4189	27.1378	1	Izmir
+Socoh@Jos.15.35-2Ch	32.3421	35.032	1	Khirbet Shuweikat er Ras
+Socoh@Jos.15.48	31.4009	35.0061	1	Khirbet Shuweikah
+Sodom@Gen.10.19-Rev	31.2085	35.4492	0	
+Solomon's_Portico@Act.3.11-	31.7767	35.2342	1	
+Sorek_Valley@Jdg.16.4	31.7558	35.05	1	Nahal Sorek
+Spain@Rom.15.24-	40.21	-4.35	1	Hispania
+Straight@Act.9.11	33.5092	36.3114	1	Straight Street
+Succoth@Exo.12.37-Num	30.5527	32.099	0	Tell el Maskhuta
+Succoth@Gen.33.17-Psa	32.1966	35.6212	1	Tell Deir Alla
+Suph@Deu.1.1	28.75	34.75	0	
+Suphah@Num.21.14	31.6656	35.8175	0	Sufeh
+Sur@2Ki.11.6	31.7767	35.2342	1	
+Susa@Ezr.4.9-Dan	32.1892	48.2578	1	Shush
+Sychar@Jhn.4.5	32.2178	35.289	0	Askar
+Syene@Isa.49.12-Ezk	24.0889	32.8997	1	Aswan
+Syracuse@Act.28.12	37.0639	15.2931	1	Syracuse
+Syria@Jdg.10.6-Gal	33.5111	36.3064	1	
+Syrtis@Act.27.17	31.5	18	1	Sidra
+Taanach@Jos.12.21-1Ch	32.5215	35.2191	1	Tell Ta’anakh
+Taanath-shiloh@Jos.16.6	32.1763	35.3709	0	Khirbet Tana el Fauqa
+Tabbath@Jdg.7.22	32.2868	35.6189	0	Ras Abu Tabat
+Taberah@Num.11.3-Deu	28.7887	34.2754	0	
+Tabor@1Sa.10.3	31.9228	35.2414	0	
+Tabor_Mount@Jos.19.22-Hos	32.6863	35.3929	1	Jebel et Tur
+Tadmor@1Ki.9.18-2Ch	34.547	38.274	1	Palmyra
+Tahath@Num.33.26-	30.6406	34.4111	0	
+Tahpanhes@Jer.2.16-Ezk	30.8606	32.1714	1	Tell Defenneh
+Tahtim-hodshi@2Sa.24.6	34.5578	36.5196	0	Tell Nebi Mend
+Tamar@Ezk.47.18-	30.8087	35.2459	0	En Hazeva
+Tappuah@Jos.12.17-	32.1041	35.2301	1	Tell Abu Zarad
+Tappuah@Jos.15.34	31.6955	34.996	0	Bayt Nattif
+Taralah@Jos.18.27	31.8475	35.236	0	Khirbet Erha
+Tarshish@1Ki.10.22-Jon	37.2719	-6.9442	0	
+Tarsus@Act.9.11-	36.913	34.8921	1	Tarsus
+Tekoa@2Sa.14.2-Amo	31.6325	35.2105	1	Khirbet Teku’a
+Tel-abib@Ezk.3.15	32.1261	45.2308	0	Nippur
+Tel-harsha@Ezr.2.59-Neh	32.1261	45.2308	0	Nippur
+Tel-melah@Ezr.2.59-Neh	32.1261	45.2308	0	Nippur
+Telaim@1Sa.15.4	31.1421	34.9122	0	Khirbet Abu Tulul
+Telassar@2Ki.19.12-Isa	36.7014	38.0865	0	Til Barsip
+Telem@Jos.15.24	31.1421	34.9122	0	Khirbet Abu Tulul
+Tema@Job.6.19-Jer	27.6297	38.5516	1	Tayma
+Teman@Jer.49.7-Hab	30.7458	35.6039	0	
+Terah@Num.33.27-	30.6406	34.4111	1	
+Thebes@Jer.46.25-Nam	25.7206	32.6103	1	Thebes
+Thebez@Jdg.9.50-2Sa	32.3222	35.3686	0	Tubas
+Thessalonica@Act.17.1-2Ti	40.6378	22.9458	1	Thessaloniki
+Three_Taverns@Act.28.15	41.5619	12.8739	1	Three Taverns
+Thyatira@Act.16.14-Rev	38.9202	27.8365	1	Akhisar
+Tibhath@1Ch.18.8	34.3639	36.4156	0	between Baalbek and Kadesh
+Tigris@Gen.2.14-Dan	31.0043	47.4421	1	Tigris River
+Timnah@Gen.38.12-2Ch	31.7848	34.9103	1	Tel Batash
+Timnah@Jos.15.57	31.4094	35.1338	0	
+Timnath-heres@Jos.19.50-Jdg	32.0081	35.1073	1	Khirbet Tibnah
+Tiphsah@1Ki.4.24	35.95	38.1667	0	
+Tiphsah@2Ki.15.16	32.1041	35.2301	0	
+Tirzah@Jos.12.24-Sng	32.2874	35.3378	1	Tell el Farah
+Tishbe@1Ki.17.1-2Ki	33.0286	35.5397	0	
+Tob@Jdg.11.3-2Sa	32.5633	36.2439	0	Et Tayibeh
+Tochen@1Ch.4.32	31.6159	34.8783	0	
+Tolad@1Ch.4.29	31.2447	34.8408	0	
+Tophel@Deu.1.1	30.8375	35.6042	0	Tafila
+Topheth@Jos.15.8-Jer	31.7692	35.2281	1	Hinnom Valley
+Tower_of_Eder@Gen.35.21-Mic	31.7073	35.2301	0	Khirbet es Siyar el Ghanam
+Tower_of_Hananel@Neh.3.1-Zec	31.7801	35.2343	1	Antonia Fortress
+Tower_of_the_Hundred@Neh.3.1-	31.7801	35.2343	1	
+Tower_of_the_Ovens@Neh.3.11-	31.7767	35.2342	1	
+Trachonitis@Luk.3.1	32.9695	36.4554	1	Lajat
+Travelers_Valley@Ezk.39.11	31.7539	35.7152	0	
+Troas@Act.16.8-2Ti	39.7519	26.1586	1	Alexandria Troas
+Trogyllium@Act.20.15	37.6594	27.0033	1	Cape Mycale
+Tubal@Isa.66.19-Ezk	37.2956	36.2536	1	Tabal
+Tyre@Jos.19.29-Act	33.2708	35.1961	1	Tyre
+Ulai@Dan.8.2-	32.41	48.1478	0	Ulai canal
+Ummah@Jos.19.30	32.9211	35.0883	0	
+Uphaz@Jer.10.9-Dan	18.2167	42.5	0	
+Ur@Gen.11.28-Neh	30.9622	46.1044	1	
+Uz@Job.1.1-Lam	30.7458	35.6039	0	
+Uzal@Ezk.27.19	15.3551	44.2145	0	Sanaa
+Uzza@2Ki.21.18-	31.7767	35.2342	1	
+Uzzen-sheerah@1Ch.7.24	31.895	35.0836	0	
+Valley_Gate@2Ch.26.9-Neh	31.7767	35.2342	0	
+Vedan@Ezk.27.19	33.249	35.652	1	Tel Dan
+Waheb@Num.21.14	31.6656	35.8175	1	
+Washer's_Field@2Ki.18.17-Isa	31.7672	35.236	0	
+Water_Gate@Neh.3.26-	31.7767	35.2342	1	
+Way_of_Holiness@Isa.35.8	31.7767	35.2342	1	
+Wildgoats_Rocks@1Sa.24.2	31.45	35.3833	1	
+Yeshanah_Gate@Neh.3.6-	31.7767	35.2342	1	
+Yiron@Jos.19.38	33.0833	35.4167	1	Yarun
+Zaanan@Mic.1.11	31.5653	34.8492	0	
+Zaanannim@Jos.19.33-Jdg	32.7211	35.4106	0	Hanot Taggarim
+Zalmonah@Num.33.41-	30.8122	35.3734	0	Wadi es Salmaneh
+Zanoah@Jos.15.34-Neh	31.7194	35.0013	1	Khirbet Zanu
+Zanoah@Jos.15.56	31.4502	35.0535	0	Khirbet Beit Amra
+Zaphon@Jos.13.27-Isa	32.2677	35.5772	0	Tell es Sa’idiyeh
+Zarephath@1Ki.17.9-Luk	33.4642	35.2951	1	Sarepta
+Zarethan@Jos.3.16-2Ch	32.2677	35.5772	0	Tell es Sa’idiyeh
+Zeboiim@Gen.10.19-Hos	31.2085	35.4492	0	
+Zeboim@Neh.11.34	32.003	34.8955	0	Khirbet Sabiyeh
+Zeboim_Valley@1Sa.13.18	31.835	35.3794	0	Wadi Abu ed Diba
+Zedad@Num.34.8-Ezk	34.3135	36.9242	0	Sadad
+Zela@Jos.18.28-2Sa	31.8025	35.2096	0	Khirbet Salah
+Zelzah@1Sa.10.2	31.8025	35.2096	0	
+Zemaraim@Jos.18.22-2Ch	31.9088	35.2117	0	Ras et Tahuneh
+Zenan@Jos.15.37	31.5653	34.8492	0	
+Zephath@Num.14.45-1Ch	31.2123	34.9583	1	
+Zephathah_Valley@2Ch.14.10	31.6106	34.9531	0	Wadi Safiyeh
+Zer@Jos.19.35	32.7997	35.4597	0	
+Zered@Num.21.12-Deu	31.027	35.4853	1	
+Zeredah@1Ki.11.26	32.0464	35.0972	0	Deir Ghassaneh
+Zereth-shahar@Jos.13.19	31.597	35.5593	0	Callirrhoe
+Ziddim@Jos.19.35	32.8076	35.4538	0	Hattin
+Ziklag@Jos.15.31-Neh	31.3912	34.6816	1	Tell esh Sharia
+Zimri@Jer.25.25	32.1892	48.2578	0	
+Zin@Num.13.21-Jos	30.971	35.325	1	Zin Desert
+Zior@Jos.15.54	31.5251	35.1022	0	
+Ziph@Jos.15.24	30.9968	34.9819	0	Khirbet ez Zeifeh
+Ziph@Jos.15.55-Psa	31.4748	35.1351	1	Tell Zif
+Ziphron@Num.34.9	34.2667	37.0667	0	Huwwarin
+Ziz@2Ch.20.16	31.5607	35.3836	0	Wadi Hasasah
+Zoan@Num.13.22-Ezk	30.9769	31.88	1	Tanis
+Zoar@Gen.13.10-Jer	31.0369	35.4877	0	Al Safi
+Zobah@1Sa.14.47-2Ch	33.9353	36.1508	1	
+Zophim@Num.23.14	31.7711	35.7339	0	Tila as Safa
+Zorah@Jos.15.33-Neh	31.774	34.9853	1	Tel Tzora
+Zuph@1Sa.9.5	31.8543	35.2316	0	

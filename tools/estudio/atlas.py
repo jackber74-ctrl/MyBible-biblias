@@ -85,9 +85,12 @@ def read_locations(path: Path) -> dict[str, tuple[float, float, int, str]]:
 
 def location(e: dict, known: dict) -> tuple:
     """(lat, lon, segura, nombre actual). Un lugar con varias identificaciones usa la más segura."""
-    found = [known[o] for o in as_list((e.get("alternate_sources") or {}).get("obi")) if o in known]
-    if found:
-        return max(found, key=lambda x: x[2])
+    sources = e.get("alternate_sources") or {}
+    # Los lugares con homónimos (Betel, Antioquía...) no traen el id de OpenBible.info, pero sí el de TIPNR.
+    for key in ("obi", "tipnr"):
+        found = [known[i] for o in as_list(sources.get(key)) for i in [o.split("|")[-1]] if i in known]
+        if found:
+            return max(found, key=lambda x: x[2])
     geo = e.get("geocoordinates") or {}
     for src in COORD_SOURCES:
         try:
@@ -201,12 +204,22 @@ def build(entities: dict, locations: dict, mapping: dict, topics: dict, routes: 
                 if other and other != n:
                     links.add((n, rel, other))
     route_rows, stop_rows, missing = [], [], []
-    by_name = {names(entities[eid]).get("en", ("",))[0]: eid for eid in reversed(keep) if entities[eid]["type"] == "place"}
+
+    def by_name(english: str, ref: tuple) -> str | None:
+        """El lugar con ese nombre en inglés que aparece en el pasaje; si no hay, el más citado."""
+        def plain(x: str) -> str:
+            return re.sub(r"[^a-z]", "", x.lower())
+        found = [
+            eid for eid in keep if entities[eid]["type"] == "place"
+            and plain(english) in (plain(eid.split(":")[1]), plain(names(entities[eid]).get("en", ("",))[0]))
+        ]
+        return max(found, key=lambda eid: (ref in refs[eid], len(refs[eid])), default=None)
+
     for k, r in enumerate(routes):
         route_rows += [(r["id"], k, r["line"], lang, t) for lang, t in r["titles"].items()]
         for i, (oid, *ref, english) in enumerate(r["stops"]):
-            # Algunos lugares de ACAI no traen el id de OpenBible.info: se buscan por su nombre.
-            eid = obi[oid] if obi.get(oid) in ids else by_name.get(english)
+            # Sin id de OpenBible.info se busca por su nombre y el pasaje.
+            eid = obi[oid] if obi.get(oid) in ids else by_name(english, tuple(ref))
             if eid not in ids:
                 near = [(k, e.get("primary_id"), len(as_list(e.get("references")))) for k, e in entities.items()
                         if english.split()[-1].lower() in k.lower()]
