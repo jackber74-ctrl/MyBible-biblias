@@ -1,0 +1,27 @@
+name: Probar paquetes de estudio
+# En cada PR: corre las pruebas y convierte los recursos de Bible Aquifer sin publicar nada.
+on:
+  pull_request:
+    paths:
+      - .github/workflows/estudio*.yml
+      - tools/estudio/**
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probar
+        run: pip install -q pytest pysword==0.2.8 && cd tools/estudio && python -m pytest -q
+      - name: Convertir Bible Aquifer
+        run: bash tools/estudio/aquifer.sh paquetes
+      - name: Muestra
+        run: |
+          ls -l paquetes
+          sqlite3 paquetes/comentario-AquiferNotasEs.sqlite "SELECT book, chapter, verse_start, verse_end, substr(text, 1, 400) FROM entries WHERE (book='GEN' AND chapter=1 AND verse_start<4) OR (book='JHN' AND chapter=3 AND verse_start=16)"
+          sqlite3 paquetes/temas.sqlite "SELECT title, substr(text, 1, 300), (SELECT count(*) FROM refs WHERE topic=id) FROM topics ORDER BY id LIMIT 12"

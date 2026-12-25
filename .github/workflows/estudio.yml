@@ -1,6 +1,6 @@
 name: Paquetes de estudio
 # Genera los paquetes de estudio (referencias cruzadas de OpenBible.info, CC BY,
-# comentarios de dominio público de CrossWire, palabras originales de STEPBible y el diccionario bíblico de UBS en español) y los publica en el release "estudio".
+# comentarios de dominio público de CrossWire, palabras originales de STEPBible, notas y temas de Bible Aquifer y el diccionario bíblico de UBS en español) y los publica en el release "estudio".
 on:
   workflow_dispatch:
   push:
@@ -31,6 +31,9 @@ jobs:
         run: |
           curl -sSfL -o mods.d.tar.gz https://www.crosswire.org/ftpmirror/pub/sword/raw/mods.d.tar.gz
           python tools/estudio/comentarios.py --listar mods.d.tar.gz
+      - name: Notas de estudio y diccionario por temas en español (Bible Aquifer, CC BY-SA)
+        run: |
+          bash tools/estudio/aquifer.sh paquetes || echo "ERROR con Bible Aquifer: se conservan los paquetes ya publicados"
       - name: Comentarios de dominio público
         run: |
           for m in MHCC JFB Barnes Clarke Wesley; do
