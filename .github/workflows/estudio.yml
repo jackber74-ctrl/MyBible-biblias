@@ -34,6 +34,9 @@ jobs:
       - name: Notas de estudio y diccionario por temas en español (Bible Aquifer, CC BY-SA)
         run: |
           bash tools/estudio/aquifer.sh paquetes || echo "ERROR con Bible Aquifer: se conservan los paquetes ya publicados"
+      - name: Atlas de personas y lugares (ACAI, CC BY-SA; OpenBible.info, CC BY)
+        run: |
+          bash tools/estudio/atlas.sh paquetes || { rm -f paquetes/atlas.sqlite; echo "ERROR con el atlas: se conserva el ya publicado"; }
       - name: Comentarios de dominio público
         run: |
           for m in MHCC JFB Barnes Clarke Wesley; do

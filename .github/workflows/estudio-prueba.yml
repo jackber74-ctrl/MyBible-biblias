@@ -26,5 +26,13 @@ jobs:
           sqlite3 paquetes/comentario-AquiferNotasEs.sqlite "SELECT book, chapter, verse_start, verse_end, substr(text, 1, 400) FROM entries WHERE (book='GEN' AND chapter=1 AND verse_start<4) OR (book='JHN' AND chapter=3 AND verse_start=16)"
           sqlite3 paquetes/temas.sqlite "SELECT title, substr(text, 1, 300), (SELECT count(*) FROM refs WHERE topic=id) FROM topics ORDER BY id LIMIT 12"
           sqlite3 paquetes/temas.sqlite "SELECT title FROM topics WHERE id % 60 = 0"
-      - name: Atlas
-        run: bash tools/estudio/atlas.sh paquetes
+      - name: Atlas (personas, lugares, viajes y mapa)
+        run: |
+          bash tools/estudio/atlas.sh paquetes
+          ls -l paquetes/atlas.sqlite
+          sqlite3 paquetes/atlas.sqlite "SELECT type, count(*) FROM entities GROUP BY type ORDER BY 2 DESC"
+          sqlite3 paquetes/atlas.sqlite "SELECT lang, count(*), sum(description='') FROM names GROUP BY lang"
+          sqlite3 paquetes/atlas.sqlite "SELECT e.slug, n.name, e.type, e.lat, e.lon, e.safe, e.modern, e.topic, e.verses, n.description FROM entities e JOIN names n ON n.entity=e.id AND n.lang='es' ORDER BY e.verses DESC LIMIT 40"
+          sqlite3 paquetes/atlas.sqlite "SELECT e.slug, n.name, e.type, e.lat, e.lon, e.safe, e.modern, e.topic, e.verses, n.description FROM entities e JOIN names n ON n.entity=e.id AND n.lang='es' WHERE e.id % 70 = 0"
+          sqlite3 paquetes/atlas.sqlite "SELECT s.route, s.ord, n.name, e.lat, e.lon FROM stops s JOIN entities e ON e.id=s.entity JOIN names n ON n.entity=e.id AND n.lang='es' ORDER BY 1, 2"
+          sqlite3 paquetes/atlas.sqlite "SELECT rel, n.name FROM links l JOIN entities e ON e.id=l.entity JOIN names n ON n.entity=l.other AND n.lang='es' WHERE e.slug IN ('person:David', 'person:Abraham')"

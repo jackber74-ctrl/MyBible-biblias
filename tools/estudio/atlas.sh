@@ -1,12 +1,20 @@
 #!/usr/bin/env bash
-# Baja solo las personas y los lugares de ACAI (Bible Aquifer) para el atlas.
+# Baja las personas y los lugares de ACAI (Bible Aquifer) y genera atlas.sqlite.
 set -euo pipefail
 out="${1:?carpeta de salida}"
+here="$(cd "$(dirname "$0")" && pwd)"
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
-git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/BibleAquifer/ACAI.git" "$tmp/ACAI"
-git -C "$tmp/ACAI" sparse-checkout set people places
-cd "$tmp/ACAI"
-git ls-tree -d -r --name-only HEAD | head -60
-cat people/README.md places/README.md
-for n in Abraham Aaron Bethel Corinth; do find people places -name "$n.json" -exec sh -c 'echo "## $1"; head -c 9000 "$1"' _ {} \; ; done
+
+bajar() {
+  git clone -q --depth 1 --filter=blob:none --sparse "https://github.com/BibleAquifer/$1.git" "$tmp/$1"
+  git -C "$tmp/$1" sparse-checkout set "${@:2}"
+}
+
+bajar ACAI people/json places/json
+bajar AquiferOpenBibleDictionary spa
+base="https://raw.githubusercontent.com/STEPBible/STEPBible-Data/master/Translators%20Amalgamated%20OT%2BNT"
+for p in Gen-Deu Jos-Est Job-Sng Isa-Mal; do
+  curl -sSfL -o "$tmp/TAHOT $p.txt" "$base/TAHOT%20$p%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt"
+done
+python "$here/atlas.py" "$tmp/ACAI" "$tmp/AquiferOpenBibleDictionary/spa" "$out" "$tmp"/TAHOT*.txt
