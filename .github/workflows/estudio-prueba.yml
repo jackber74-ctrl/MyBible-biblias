@@ -26,3 +26,5 @@ jobs:
           sqlite3 paquetes/comentario-AquiferNotasEs.sqlite "SELECT book, chapter, verse_start, verse_end, substr(text, 1, 400) FROM entries WHERE (book='GEN' AND chapter=1 AND verse_start<4) OR (book='JHN' AND chapter=3 AND verse_start=16)"
           sqlite3 paquetes/temas.sqlite "SELECT title, substr(text, 1, 300), (SELECT count(*) FROM refs WHERE topic=id) FROM topics ORDER BY id LIMIT 12"
           sqlite3 paquetes/temas.sqlite "SELECT title FROM topics WHERE id % 60 = 0"
+      - name: Atlas
+        run: bash tools/estudio/atlas.sh paquetes
