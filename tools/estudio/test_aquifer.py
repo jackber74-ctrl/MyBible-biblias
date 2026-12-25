@@ -80,3 +80,10 @@ def test_topics(resource, tmp_path):
 def test_rejects_other_licenses(resource, tmp_path):
     with pytest.raises(SystemExit):
         a.convert_notes(resource({}, license_name="Copyrighted"), tmp_path / "out")
+
+
+def test_split_heading():
+    assert a.split_heading("Aarón", "AARÓN*\nHermano de Moisés.") == ("Aarón", "Hermano de Moisés.")
+    assert a.split_heading("Aaron’s Rod", "VARA DE AARÓN*\nEra…") == ("Vara de Aarón", "Era…")
+    assert a.split_heading("Ab", "Un mes.\nOtro.") == ("Ab", "Un mes.\nOtro.")
+    assert a.split_heading("Ab", "Un mes.") == ("Ab", "Un mes.")

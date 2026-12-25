@@ -62,6 +62,25 @@ def norm(s: str) -> str:
     return "".join(ch for ch in s if unicodedata.category(ch) != "Mn").strip()
 
 
+_SMALL = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "en", "a", "al", "con", "por", "para", "un", "una"}
+
+
+def split_heading(title: str, text: str) -> tuple[str, str]:
+    """El artículo empieza repitiendo su título en mayúsculas («VARA DE AARÓN*»). Se quita del
+    texto; si el título del recurso quedó en inglés («Aaron’s Rod»), se usa el del artículo."""
+    head, _, rest = text.partition("\n")
+    clean = head.replace("*", "").strip()
+    rest = rest.strip()
+    if not rest or not clean or len(clean) > 90:
+        return title, text
+    if norm(clean) == norm(title):
+        return title, rest
+    if clean != clean.upper() or clean == clean.lower():
+        return title, text
+    words = [w if w in _SMALL and i else w[:1].upper() + w[1:] for i, w in enumerate(clean.lower().split())]
+    return " ".join(words), rest
+
+
 def parse_ref(usfm: str | None, number: str | None) -> tuple[str, int, int] | None:
     """Prefiere la referencia USFM: no depende de cómo se numeren los libros."""
     m = _USFM.match(usfm or "")
@@ -185,10 +204,9 @@ def convert_topics(folder: Path, out_dir: Path) -> dict:
         text = to_text(a["content"])
         if not a["title"] or not text:
             continue
-        if text.startswith(a["title"] + "\n"):
-            text = text[len(a["title"]) :].strip()
+        title, text = split_heading(a["title"], text)
         n = len(topics) + 1
-        topics.append((n, a["title"], norm(a["title"]), text))
+        topics.append((n, title, norm(title), text))
         found = {r for p in passages(a) for r in by_chapter(p)}
         refs += [(n, *r) for r in sorted(found, key=lambda r: (BOOKS.index(r[0]), *r[1:]))]
     info = {
