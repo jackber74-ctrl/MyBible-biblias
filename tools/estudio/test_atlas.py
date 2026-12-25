@@ -22,7 +22,7 @@ def construir(tmp_path, routes=()):
     ]}
     out = tmp_path / "atlas.sqlite"
     base = {"region": [0, 0, 1, 1], "land": [[[1, 2], [3.5, 4]]], "lakes": [], "rivers": []}
-    atlas.build(entities, {"a1": (31.7, 35.2, 1, "Bethlehem")}, {("MIC", 5, 1): ("MIC", 5, 2)}, {"5": "David"},
+    atlas.build(entities, {"a1": (31.7, 35.2, 1, "Bethlehem")}, {("MIC", 5, 1): ("MIC", 5, 2)}, {"5": "Belén"},
                 list(routes), base, out)
     return sqlite3.connect(out)
 
@@ -39,7 +39,7 @@ def test_familia_lugar_de_nacimiento_y_articulo(tmp_path):
                        "JOIN entities b ON b.id = other ORDER BY 1, 2").fetchall()
     assert lazos == [("person:David", "birth", "place:Bethlehem"), ("person:David", "father", "person:Jesse"),
                      ("person:Jesse", "child", "person:David")]
-    assert db.execute("SELECT topic FROM entities WHERE slug = 'person:David'").fetchone() == ("David",)
+    assert db.execute("SELECT topic FROM entities WHERE slug = 'person:David'").fetchone() == ("Belén",)
 
 
 def test_ubicacion_y_mapa(tmp_path):
@@ -54,3 +54,11 @@ def test_viajes_del_archivo():
     known = atlas.read_locations(atlas.HERE / "ubicaciones.tsv")
     assert [r["id"] for r in routes] == ["abraham", "exodo", "jesus", "pablo1", "pablo2", "pablo3", "roma"]
     assert all(s[0] in known for r in routes for s in r["stops"])
+
+
+def test_elige_el_articulo_que_corresponde():
+    assert atlas.best_topic(["Pedro, Primera Letra de", "Pedro, el Apóstol"], "Pedro") == "Pedro, el Apóstol"
+    assert atlas.best_topic(["Egipto, Arroyo de", "Egipto, egipcios"], "Egipto") == "Egipto, egipcios"
+    assert atlas.best_topic(["Juan (Persona)", "Juan el Bautista"], "Juan (el Bautista)") == "Juan el Bautista"
+    assert atlas.best_topic(["Asna"], "Asena (Josué 15:33)") == "Asna"
+    assert atlas.best_topic(["Hierro"], "Irón") is None

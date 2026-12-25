@@ -15,6 +15,7 @@ import json
 import re
 import sqlite3
 import sys
+from difflib import SequenceMatcher
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -126,6 +127,28 @@ def topic_titles(folder: Path) -> dict[str, str]:
     return out
 
 
+def best_topic(titles: list[str], name: str) -> str | None:
+    """ACAI enlaza varios artículos («Pedro, Primera Carta de», «Pedro, el Apóstol»): el que mejor
+    corresponde al nombre, o ninguno si no se parecen («Irón», la ciudad, enlaza «Hierro»)."""
+    def words(s: str) -> str:
+        return " ".join(re.findall(r"\w+", norm(s)))
+
+    def base(s: str) -> str:
+        return words(re.split(r"[(,]", s)[0])
+
+    def rank(title: str) -> tuple:
+        same = 0 if words(title) == words(name) else 1 if words(title) == base(name) else 2
+        person = 0 if re.search(r"\((persona|lugar)\)|ap[oó]stol", title.lower()) else 1
+        return same, base(title) != base(name), person, len(title)
+
+    def alike(title: str) -> bool:
+        return base(name) in words(title) or max(
+            SequenceMatcher(None, w, base(name)).ratio() for w in [base(title), *words(title).split()]
+        ) > 0.65
+
+    return min((t for t in titles if words(t) and alike(t)), key=rank, default=None)
+
+
 def read_routes(path: Path) -> list[dict]:
     routes = []
     for ln in path.read_text("utf-8").splitlines():
@@ -186,9 +209,10 @@ def build(entities: dict, locations: dict, mapping: dict, topics: dict, routes: 
         kind = None
         if e["type"] == "place":
             lat, lon, safe, modern = location(e, locations)
-            kind = next(iter(as_list((e.get("place_types") or {}).get("acai"))), None)
+            kind = next(iter(as_list((e.get("place_types") or {}).get("acai"))), "").strip() or None
         aq = [a.split("|") for a in as_list((e.get("alternate_sources") or {}).get("aquifer"))]
-        topic = next((topics[a[0]] for a in aq if a[-1] == "TyndaleBibleDictionary" and a[0] in topics), None)
+        topic = best_topic([topics[a[0]] for a in aq if a[-1] == "TyndaleBibleDictionary" and a[0] in topics],
+                           names(e).get("es", ("",))[0])
         rows.append((n, eid, e["type"], e.get("gender"), kind, lat, lon, safe, modern or None, topic, len(refs[eid])))
         name_rows += [(n, lang, nm, norm(nm), text) for lang, (nm, text) in names(e).items()]
         ref_rows += [(n, *r) for r in sorted(refs[eid], key=lambda r: (BOOKS.index(r[0]), *r[1:]))]

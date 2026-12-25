@@ -34,5 +34,6 @@ jobs:
           sqlite3 paquetes/atlas.sqlite "SELECT lang, count(*), sum(description='') FROM names GROUP BY lang"
           sqlite3 paquetes/atlas.sqlite "SELECT e.slug, n.name, e.type, e.lat, e.lon, e.safe, e.modern, e.topic, e.verses, n.description FROM entities e JOIN names n ON n.entity=e.id AND n.lang='es' ORDER BY e.verses DESC LIMIT 40"
           sqlite3 paquetes/atlas.sqlite "SELECT e.slug, n.name, e.type, e.lat, e.lon, e.safe, e.modern, e.topic, e.verses, n.description FROM entities e JOIN names n ON n.entity=e.id AND n.lang='es' WHERE e.id % 70 = 0"
+          sqlite3 paquetes/atlas.sqlite "SELECT n.name || ' = ' || e.topic FROM entities e JOIN names n ON n.entity=e.id AND n.lang='es' WHERE e.verses > 20 ORDER BY e.verses DESC LIMIT 250"
           sqlite3 paquetes/atlas.sqlite "SELECT s.route, s.ord, n.name, e.lat, e.lon FROM stops s JOIN entities e ON e.id=s.entity JOIN names n ON n.entity=e.id AND n.lang='es' ORDER BY 1, 2"
           sqlite3 paquetes/atlas.sqlite "SELECT rel, n.name FROM links l JOIN entities e ON e.id=l.entity JOIN names n ON n.entity=l.other AND n.lang='es' WHERE e.slug IN ('person:David', 'person:Abraham')"
