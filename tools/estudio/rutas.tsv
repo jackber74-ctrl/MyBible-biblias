@@ -1,0 +1,108 @@
+# Viajes para el mapa. «ruta» abre un viaje: id, 1 si se une con una línea, y su título en es|en|pt|fr|zh|ar|hi.
+# Cada parada: id del lugar en OpenBible.info (ver ubicaciones.tsv), pasaje y, como ayuda, su nombre en inglés.
+ruta	abraham	1	El viaje de Abraham|Abraham's journey|A viagem de Abraão|Le voyage d'Abraham|亚伯拉罕的旅程|رحلة إبراهيم|अब्राहम की यात्रा
+a6cf75c	GEN 11:31	Ur
+a6d9af3	GEN 11:31	Haran
+adf74d4	GEN 12:6	Shechem
+a64f355	GEN 12:8	Bethel
+af301ca	GEN 12:10	Egypt
+a64f355	GEN 13:3	Bethel
+a85151a	GEN 13:18	Hebron
+a3f5814	GEN 20:1	Gerar
+ad2f6c2	GEN 21:31	Beersheba
+adaf385	GEN 22:2	Moriah
+a85151a	GEN 23:19	Hebron
+ruta	exodo	1	El éxodo hasta la tierra prometida|The Exodus to the Promised Land|O êxodo até a terra prometida|L'Exode jusqu'à la terre promise|出埃及到应许之地|الخروج إلى أرض الموعد|निर्गमन से प्रतिज्ञा के देश तक
+a079b21	EXO 12:37	Rameses
+aa28709	EXO 13:20	Succoth
+a27d0e0	EXO 13:20	Etham
+ababfd2	EXO 14:2	Pi-hahiroth
+ad3970d	EXO 15:23	Marah
+a2410c1	EXO 15:27	Elim
+a05ebb7	EXO 17:1	Rephidim
+abfba2a	EXO 19:1	Mount Sinai
+ae7836a	NUM 11:34	Kibroth-hattaavah
+a1b6474	NUM 11:35	Hazeroth
+ac2cef0	NUM 13:26	Kadesh-barnea
+ad8027f	NUM 20:22	Mount Hor
+aefaa2d	DEU 34:1	Mount Nebo
+a51d1fa	JOS 3:1	Abel-shittim
+a231f80	JOS 6:1	Jericho
+ruta	jesus	0	Lugares del ministerio de Jesús|Places of Jesus' ministry|Lugares do ministério de Jesus|Lieux du ministère de Jésus|耶稣传道的地方|أماكن خدمة يسوع|यीशु की सेवकाई के स्थान
+a112427	MAT 2:1	Bethlehem
+af5884f	LUK 4:16	Nazareth
+af2161c	MRK 1:21	Capernaum
+a031bda	JHN 2:1	Cana
+a27b472	JHN 4:5	Sychar
+aee679c	LUK 7:11	Nain
+a91b732	MRK 8:22	Bethsaida
+ab7bf48	MAT 16:13	Caesarea Philippi
+a231f80	LUK 19:1	Jericho
+a4f35bc	JHN 11:1	Bethany
+a15257a	MAT 21:10	Jerusalem
+ae7274b	LUK 24:13	Emmaus
+ruta	pablo1	1	Primer viaje de Pablo|Paul's first journey|Primeira viagem de Paulo|Premier voyage de Paul|保罗第一次旅行布道|رحلة بولس الأولى|पौलुस की पहली यात्रा
+ae41ab4	ACT 13:1	Antioch (Siria)
+a6d306d	ACT 13:4	Seleucia
+afa863b	ACT 13:5	Salamis
+a314765	ACT 13:6	Paphos
+aff04b8	ACT 13:13	Perga
+a6c704a	ACT 13:14	Antioch (Pisidia)
+ae425aa	ACT 13:51	Iconium
+af0719d	ACT 14:6	Lystra
+aa401a9	ACT 14:20	Derbe
+af0719d	ACT 14:21	Lystra
+ae425aa	ACT 14:21	Iconium
+a6c704a	ACT 14:21	Antioch (Pisidia)
+aff04b8	ACT 14:25	Perga
+ac744c1	ACT 14:25	Attalia
+ae41ab4	ACT 14:26	Antioch (Siria)
+ruta	pablo2	1	Segundo viaje de Pablo|Paul's second journey|Segunda viagem de Paulo|Deuxième voyage de Paul|保罗第二次旅行布道|رحلة بولس الثانية|पौलुस की दूसरी यात्रा
+ae41ab4	ACT 15:35	Antioch (Siria)
+aa401a9	ACT 16:1	Derbe
+af0719d	ACT 16:1	Lystra
+a91c509	ACT 16:8	Troas
+a68750d	ACT 16:11	Samothrace
+a6a7150	ACT 16:11	Neapolis
+a49e1d0	ACT 16:12	Philippi
+a4bdea7	ACT 17:1	Amphipolis
+ab20df9	ACT 17:1	Apollonia
+afa9d8e	ACT 17:1	Thessalonica
+a62fe31	ACT 17:10	Berea
+a1fe6e7	ACT 17:15	Athens
+a6f437a	ACT 18:1	Corinth
+aa31dd3	ACT 18:18	Cenchreae
+a5feb15	ACT 18:19	Ephesus
+a58735e	ACT 18:22	Caesarea
+ae41ab4	ACT 18:22	Antioch (Siria)
+ruta	pablo3	1	Tercer viaje de Pablo|Paul's third journey|Terceira viagem de Paulo|Troisième voyage de Paul|保罗第三次旅行布道|رحلة بولس الثالثة|पौलुस की तीसरी यात्रा
+ae41ab4	ACT 18:23	Antioch (Siria)
+a5feb15	ACT 19:1	Ephesus
+a49e1d0	ACT 20:6	Philippi
+a91c509	ACT 20:6	Troas
+a0a2ca7	ACT 20:13	Assos
+a33910d	ACT 20:14	Mitylene
+a4c2c75	ACT 20:15	Chios
+acf6ec0	ACT 20:15	Samos
+a55027d	ACT 20:15	Miletus
+a398e5d	ACT 21:1	Cos
+a4218ee	ACT 21:1	Rhodes
+ade301b	ACT 21:1	Patara
+a160272	ACT 21:3	Tyre
+abc2af0	ACT 21:7	Ptolemais
+a58735e	ACT 21:8	Caesarea
+a15257a	ACT 21:17	Jerusalem
+ruta	roma	1	El viaje de Pablo a Roma|Paul's voyage to Rome|A viagem de Paulo a Roma|Le voyage de Paul à Rome|保罗往罗马的旅程|رحلة بولس إلى روما|पौलुस की रोम यात्रा
+a58735e	ACT 27:1	Caesarea
+a98e4d7	ACT 27:3	Sidon
+aa4b3e2	ACT 27:5	Myra
+ab793ce	ACT 27:7	Cnidus
+aae626a	ACT 27:8	Fair Havens
+aca2b0a	ACT 27:16	Cauda
+a57835d	ACT 28:1	Malta
+a1e3697	ACT 28:12	Syracuse
+a63bb26	ACT 28:13	Rhegium
+a4488e9	ACT 28:13	Puteoli
+a121d5e	ACT 28:15	Forum of Appius
+afef438	ACT 28:15	Three Taverns
+afc8e7a	ACT 28:16	Rome
