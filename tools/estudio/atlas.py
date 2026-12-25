@@ -196,7 +196,7 @@ def build(entities: dict, locations: dict, mapping: dict, topics: dict, routes: 
             name = (loc.get("preferred_label") or "").strip()
             text = next((d["description"].strip() for d in loc.get("descriptions") or [] if d.get("description")), "")
             if name:
-                res[lang] = (name, text)
+                res[lang] = (name[0].upper() + name[1:], text)  # «monte Sinaí» -> «Monte Sinaí»
         return res
 
     keep = sorted(e for e in refs if refs[e] and entities[e]["type"] in ("person", "place") and names(entities[e]))
