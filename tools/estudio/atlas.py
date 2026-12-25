@@ -208,7 +208,7 @@ def build(entities: dict, locations: dict, mapping: dict, topics: dict, routes: 
     def by_name(english: str, ref: tuple) -> str | None:
         """El lugar con ese nombre en inglés que aparece en el pasaje; si no hay, el más citado."""
         def plain(x: str) -> str:
-            return re.sub(r"[^a-z]", "", x.lower())
+            return re.sub(r"[^a-z]|mount|\bmt\b", "", x.lower())
         found = [
             eid for eid in keep if entities[eid]["type"] == "place"
             and plain(english) in (plain(eid.split(":")[1]), plain(names(entities[eid]).get("en", ("",))[0]))
